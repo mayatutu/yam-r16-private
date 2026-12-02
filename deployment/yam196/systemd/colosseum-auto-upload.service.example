@@ -1,0 +1,10 @@
+[Unit]
+Description=Upload completed Colosseum policy A/B datasets with server receipts
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/ai/colosseum-client
+Environment=PYTHONPATH=/home/ai/colosseum-client/src
+ExecStart=/home/ai/colosseum-client/.venv/bin/python /home/ai/colosseum-client/scripts/auto_upload.py
+TimeoutStartSec=infinity
+UMask=0077

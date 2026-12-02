@@ -1,0 +1,6 @@
+# Preserve the captured bytes (including existing mixed line endings) for SHA verification.
+* -text
+*.stl binary
+*.png binary
+*.jpg binary
+*.jpeg binary

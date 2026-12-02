@@ -1,0 +1,13 @@
+[Unit]
+Description=Colosseum uploads at 04:30, 12:30, 20:30 Beijing time
+
+[Timer]
+OnCalendar=*-*-* 04:30:00 Asia/Shanghai
+OnCalendar=*-*-* 12:30:00 Asia/Shanghai
+OnCalendar=*-*-* 20:30:00 Asia/Shanghai
+Persistent=true
+AccuracySec=1s
+Unit=colosseum-auto-upload.service
+
+[Install]
+WantedBy=timers.target

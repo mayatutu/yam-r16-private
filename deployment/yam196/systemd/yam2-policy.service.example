@@ -1,0 +1,17 @@
+[Unit]
+Description=YAM2 Policy boot activation through official GUI (8000)
+Requires=yam2-gui.service
+After=yam2-gui.service
+PartOf=yam2-gui.service
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+WorkingDirectory=/home/ai/colosseum-client
+ExecStart=/home/ai/colosseum-client/.venv/bin/python -B /home/ai/.local/share/yam2-autostart/policy.py
+ExecStop=/home/ai/colosseum-client/.venv/bin/python -B /home/ai/.local/share/yam2-autostart/policy.py --stop
+TimeoutStartSec=270
+Environment=PATH=/home/ai/.local/bin:/home/ai/colosseum-client/.venv/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PYTHONDONTWRITEBYTECODE=1
+TimeoutStopSec=150
+[Install]
+WantedBy=default.target

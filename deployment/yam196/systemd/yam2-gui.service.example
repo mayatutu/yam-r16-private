@@ -1,0 +1,17 @@
+[Unit]
+Description=YAM2 original GUI and Policy supervisor (8770)
+Wants=yam2-policy.service
+StartLimitIntervalSec=120
+StartLimitBurst=5
+[Service]
+Type=simple
+WorkingDirectory=/home/ai/colosseum-client
+ExecStart=/home/ai/colosseum-client/.venv/bin/python -B -u /home/ai/colosseum-client/scripts/eval_gui.py --config /home/ai/colosseum-client/configs/robot.yam-joint-llm.yaml --server-dir /home/ai/colosseum-policy-server --server-config local/local-runtime-yam-agent-joint.yaml --port 8770
+Restart=on-failure
+RestartSec=5
+KillMode=mixed
+Environment=PATH=/home/ai/.local/bin:/home/ai/colosseum-client/.venv/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PYTHONDONTWRITEBYTECODE=1
+TimeoutStopSec=150
+[Install]
+WantedBy=default.target

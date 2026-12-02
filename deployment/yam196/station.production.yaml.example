@@ -1,0 +1,22 @@
+robot: yam
+display_name: YAM2
+client_root: /home/ai/yam-r16-site-integration-20261127/candidate/client
+client_python: /home/ai/colosseum-client/.venv/bin/python
+robot_config: /home/ai/yam-r16-site-integration-20261127/prepared-config/client.production.yaml
+database: /home/ai/colosseum-unified-ui-yam2/data/yam2.sqlite3
+people: []
+feedback_generation_enabled: false
+policy_config: /home/ai/colosseum-policy-server/local/local-runtime-yam-agent-joint.yaml
+maintenance:
+  kind: client_gui
+  url: http://127.0.0.1:8770
+  can_reset_script: /home/ai/i2rt/scripts/reset_all_can.sh
+feishu_reporting_enabled: true
+feishu_reporting:
+  root: /home/ai/colosseum-unified-ui-yam2/feishu
+  python: /home/ai/colosseum-feishu-venv/bin/python
+preserve_failed_captures: true
+task_difficulty_enabled: true
+provider_urls:
+  openai: https://api.openai.com/v1
+  anthropic: https://api.anthropic.com/v1

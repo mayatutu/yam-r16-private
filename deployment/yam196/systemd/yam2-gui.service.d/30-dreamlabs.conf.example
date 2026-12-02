@@ -1,0 +1,2 @@
+[Service]
+EnvironmentFile=-/home/ai/.config/yam2/dreamlabs.env

@@ -1,0 +1,2181 @@
+{
+  "captured_at": "2026-12-02T17:57:33.704855+08:00",
+  "host": "yam196",
+  "source_root": "/home/ai/yam-r16-site-integration-20261127/candidate",
+  "files": {
+    "client/pyproject.toml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/pyproject.toml",
+      "sha256": "17e0cf5c8701037ef7c72633a824cb7ca53271818c53d21e9f936e37629f404f",
+      "transformed": false
+    },
+    "client/uv.lock": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/uv.lock",
+      "sha256": "47b68a8366cd5aea6a057c72f45781a3475f57222b509990c655c76fd321a7d1",
+      "transformed": false
+    },
+    "client/src/colosseum_client/local_protocol.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/local_protocol.py",
+      "sha256": "fd9b2c23c3b7d93ddb5ce8422430da73d36fbadae8731372e7f57367db52a15b",
+      "transformed": false
+    },
+    "client/src/colosseum_client/roboeval_export.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/roboeval_export.py",
+      "sha256": "3a5b9553823c3e10bce59e72ef8f16b0d8df5cbd0436cb091bc1418df815c3d1",
+      "transformed": false
+    },
+    "client/src/colosseum_client/diagnostics.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/diagnostics.py",
+      "sha256": "021b6ad4a046acd9e4c8002a00efba8af265f23b40d1eb6e76efa4d2c3537a37",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robot_interface.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robot_interface.py",
+      "sha256": "0a2f12f1b82836bcce36b2b329e790d9b9692005dd518b122cc664cd1ad720c6",
+      "transformed": false
+    },
+    "client/src/colosseum_client/local_check.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/local_check.py",
+      "sha256": "7ce7670438bbf6dc930131043f15b6775b997476a8e8f4d5d5cdfb889506461a",
+      "transformed": false
+    },
+    "client/src/colosseum_client/http_diagnostics.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/http_diagnostics.py",
+      "sha256": "48e839217546a7cb7d906390d7b9db015f443375b7567a75ebe07f45b4afacf9",
+      "transformed": false
+    },
+    "client/src/colosseum_client/droid_robot.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/droid_robot.py",
+      "sha256": "0984e855ed8a207a521475a929654d11da4a1823cf8c9a9f1582f21dbcc90c4d",
+      "transformed": false
+    },
+    "client/src/colosseum_client/adapters.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/adapters.py",
+      "sha256": "14dc2f32c00511b0e5eece3b23dc8aaa7e3edf61a78accc023599af6aec1a503",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robot_runner.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robot_runner.py",
+      "sha256": "e53923c8fab9f7ae7de648299050be38d5aaaed09535c0546c4e69d87264a6e8",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robot_cli.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robot_cli.py",
+      "sha256": "481b4965929432d47757a03d647177932eff301c762bbd205f8ce15531c2ae31",
+      "transformed": false
+    },
+    "client/src/colosseum_client/roboeval_b6.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/roboeval_b6.py",
+      "sha256": "0ecb0aa3325aeeafe0b1b4686a66f0fac20777281262261acbb8475b4b4393ce",
+      "transformed": false
+    },
+    "client/src/colosseum_client/roboeval_shared.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/roboeval_shared.py",
+      "sha256": "1519359076703d0cb6a82217416cab4d7e176007615b7769e283dd4789b3384d",
+      "transformed": false
+    },
+    "client/src/colosseum_client/dataset_guard.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/dataset_guard.py",
+      "sha256": "0573984ab1e0757b288049d2fc057fa044a2a1fc30667ee8f61b2ea6e3c40997",
+      "transformed": false
+    },
+    "client/src/colosseum_client/dataset_paths.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/dataset_paths.py",
+      "sha256": "64370e9dadff80c8ac01b1150f8e1c48547921bc19543c9d95b4f7da8d1d92f7",
+      "transformed": false
+    },
+    "client/src/colosseum_client/hub_upload.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/hub_upload.py",
+      "sha256": "0eddb145d643ab41686ffda101454c9ab5c6c4209899e4c3a9377d4703e74141",
+      "transformed": false
+    },
+    "client/src/colosseum_client/colosseum_pb2.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/colosseum_pb2.py",
+      "sha256": "48459e3ca46e1a3a99a25bc17b0b7712cecc06afc813da27ae30cfe83f3cff5a",
+      "transformed": false
+    },
+    "client/src/colosseum_client/local_policy.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/local_policy.py",
+      "sha256": "6bddf35e2383aa5d3a5e65a01e790c7af3094548fb1244747afc8016c13438c7",
+      "transformed": false
+    },
+    "client/src/colosseum_client/dual_rate_export.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/dual_rate_export.py",
+      "sha256": "c1c914f35749c33fafbc051171b5fb1825ac731f352ad7d9e650ac1149fdabae",
+      "transformed": false
+    },
+    "client/src/colosseum_client/rover_ui.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/rover_ui.py",
+      "sha256": "e0ec8eaa94a9330300b707d8e51a352db845943ff14836319f90027d88632f2b",
+      "transformed": false
+    },
+    "client/src/colosseum_client/dataset_upload.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/dataset_upload.py",
+      "sha256": "7eeb1b9511f026663f92c28433c38e768bf5eff91e4d968f0013453b89a06dc1",
+      "transformed": false
+    },
+    "client/src/colosseum_client/llm_credentials.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/llm_credentials.py",
+      "sha256": "f266333fb090dd91fb98a08a249957b0ed2f594cd94f46926f6900475c818898",
+      "transformed": false
+    },
+    "client/src/colosseum_client/recording.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/recording.py",
+      "sha256": "9d28d6eb56495a3e18307d559d0c05876266630c6cf9972eaa0ae396f9a7a68b",
+      "transformed": false
+    },
+    "client/src/colosseum_client/continuous_recording.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/continuous_recording.py",
+      "sha256": "10683e94fecd219c53a1030390ad8971be0b3ce70508b77f5a3c371ec5a48eab",
+      "transformed": false
+    },
+    "client/src/colosseum_client/navigation.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/navigation.py",
+      "sha256": "e4691f4f3d78f87158ad0a6a5c472b0ca2e875a614955baa44921b0c74bb5c28",
+      "transformed": false
+    },
+    "client/src/colosseum_client/roboeval_feedback.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/roboeval_feedback.py",
+      "sha256": "113ae1164f878e43bdc562f5b7196ce04185f07c5381ce71f6e5f0b33ae9741e",
+      "transformed": false
+    },
+    "client/src/colosseum_client/__init__.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/__init__.py",
+      "sha256": "41608c1c7b94ddc73c39b607b45466887ebaf89f8c0fe85e3d21a2c813332dbd",
+      "transformed": false
+    },
+    "client/src/colosseum_client/cli.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/cli.py",
+      "sha256": "e99e2b6774df2f6440107a7d5e571435b2c063ff1b4169eb782028ee4a125865",
+      "transformed": false
+    },
+    "client/src/colosseum_client/roboeval_compact.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/roboeval_compact.py",
+      "sha256": "7bb4c65c27a09de71cb133d28a96d9fa31b82f7359b5d957981c658a5f1d1b16",
+      "transformed": false
+    },
+    "client/src/colosseum_client/roboeval_setup.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/roboeval_setup.py",
+      "sha256": "76ce5d0324488eca92833a503f928d7d0be996ee336d5ef05f55b79b4cf44646",
+      "transformed": false
+    },
+    "client/src/colosseum_client/roboeval_calibration.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/roboeval_calibration.py",
+      "sha256": "bf3222921c40dea2bde8bc807ec4bc168c2070cb23f8d1cac82b1da326e1b9c7",
+      "transformed": false
+    },
+    "client/src/colosseum_client/timeouts.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/timeouts.py",
+      "sha256": "425e2037dd31fb962a1728548cc016c852782d014aec543aca2f0f5b490b4d20",
+      "transformed": false
+    },
+    "client/src/colosseum_client/client.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/client.py",
+      "sha256": "d9281af744fabc271712438a85f59ea3744617efa5089d97d1da1704be76b86d",
+      "transformed": false
+    },
+    "client/src/colosseum_client/roboeval_camera.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/roboeval_camera.py",
+      "sha256": "b23194f4b706a16e1f7ee23efd885985537295a4ca6ceca40ca52e273a67b4d9",
+      "transformed": false
+    },
+    "client/src/colosseum_client/roboeval.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/roboeval.py",
+      "sha256": "baf2ebe99b33e127a19e98f3157a8c82c5ea6ac4741baa0e6390c92b34428d03",
+      "transformed": false
+    },
+    "client/src/colosseum_client/evaluation.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/evaluation.py",
+      "sha256": "5ad0c74af21119fc15a07fa1081fd5f32a7c76c8bd411943f52d52910dee4175",
+      "transformed": false
+    },
+    "client/src/colosseum_client/continuity_quality.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/continuity_quality.py",
+      "sha256": "5ecce3f99b352a42c6c00f137ab0677783b220fb0b13c96126d7ab4f4e0180ec",
+      "transformed": false
+    },
+    "client/src/colosseum_client/lerobot_export.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/lerobot_export.py",
+      "sha256": "e2ae23e840fd3adc7a116ca95fc139bc689ba043ca9031d5d41f9783a036b340",
+      "transformed": false
+    },
+    "client/src/colosseum_client/tensors.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/tensors.py",
+      "sha256": "be92cc7403b7a013d20299cada3729367b86970ba10302083a7caef3b1ebe58c",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robot_config.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robot_config.py",
+      "sha256": "0f4f4203d3991b62248ad1867fa2d4676e353b194df5dc590c9fec5761aebc28",
+      "transformed": false
+    },
+    "client/src/colosseum_client/training_delivery.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/training_delivery.py",
+      "sha256": "2a6424399478ee08e134fbf8f109d3791e2ca552c23f9f230f527c82cc9d2376",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/yam.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/yam.py",
+      "sha256": "4d6e4e6035064e15b9aff2ab6e56a7f9a6f208c2ee6b3c235814e09102fa8259",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/yam_eef.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/yam_eef.py",
+      "sha256": "d1e87e054a67ab1dc5ba6efb4558d7bc5e2859b6a79b0f850e1f01746f334f12",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/so101.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/so101.py",
+      "sha256": "8e8bdb6f507df2c53af19fb53f3495749cd741aa236815fc63104640262cb21d",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/earth_rover_mini_plus.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/earth_rover_mini_plus.py",
+      "sha256": "599b9ad87bcb0c72bae1e6958e127816c83cf42bace82acf8a9f79bed45e53e1",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/g1.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/g1.py",
+      "sha256": "b5cf1aee1f351d962a62034f8db53d7d0cc194ace2f90c621f3f0b26c3c48a95",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/__init__.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/__init__.py",
+      "sha256": "2f1b00891d4958ac928424753f187d17c32cee2f88c6ae18763f744c2f8e1344",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/franka.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/franka.py",
+      "sha256": "bb0d9c8ba447d78204e078f6cbd096571b50f4942597d8a62962f80b0e5e143f",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/so101_eef.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/so101_eef.py",
+      "sha256": "20ecc09e9c7a3ac973d159588d8f1126df0173be86568e6567251cae60c31839",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/earth_rover/browser.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/earth_rover/browser.py",
+      "sha256": "92c38d7dd0ccce29d70600cedfe5ea94d8f76de82ac236389c63f5ef048037ba",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/earth_rover/telemetry.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/earth_rover/telemetry.py",
+      "sha256": "7b6ff9c200b552f84b5dc61c816ce59462487693ada8ac7f634c4c0a7020045b",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/earth_rover/commands.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/earth_rover/commands.py",
+      "sha256": "700be22deef86d27edf2095ed8cf36409cb3dbe47ab101286ec7676a6a32b5bf",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/earth_rover/session.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/earth_rover/session.py",
+      "sha256": "c853c7848b70bc3d681d5b831aa370472dcc2c8fbbc6a9697946ee9bb0f253c6",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/earth_rover/frodobots_link.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/earth_rover/frodobots_link.py",
+      "sha256": "11523be530c0ba7ee8c02b8c6c9d21d3621e25909b90a183efd372f9240f887c",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/earth_rover/video.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/earth_rover/video.py",
+      "sha256": "adb4cee61882791a24d83e514fa0454fb521f6d2169c0c3a6001b93d7eae2ac4",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/earth_rover/__init__.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/earth_rover/__init__.py",
+      "sha256": "086aaa0a634ae359e8f0a7f8d210a5d0e78c59a860045e0c5b156147c7142fbd",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/earth_rover/link.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/earth_rover/link.py",
+      "sha256": "5ecba22a23e0cdaae52d80a8f06af2eddf67838308787963ba42a4cc08c8461f",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/earth_rover/vendor/rover.html": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/earth_rover/vendor/rover.html",
+      "sha256": "5366c95e1ec8e5cc96e8e21fbc5b425f4676db695517ce5926c41d6da882c337",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/earth_rover/vendor/AgoraRTC_N-4.24.2.js": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/earth_rover/vendor/AgoraRTC_N-4.24.2.js",
+      "sha256": "cbcf31ca3575d5bc9261e52dddb749a3827e9d05dc35dd4666efb5befc4040c5",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/earth_rover/vendor/rover.js": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/earth_rover/vendor/rover.js",
+      "sha256": "7c4c1e3e45b24e791250fd7122f68205de5ae66375cd69355c8a39824b556111",
+      "transformed": false
+    },
+    "client/src/colosseum_client/robots/earth_rover/vendor/agora-rtm-sdk-1.6.0.js": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/robots/earth_rover/vendor/agora-rtm-sdk-1.6.0.js",
+      "sha256": "383c5dee56d69f49dce12c8b4e9618e494feb18fb25414c96b5071a6c5402a54",
+      "transformed": false
+    },
+    "client/src/colosseum_client/rover_ui_static/operator.js": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/rover_ui_static/operator.js",
+      "sha256": "4d1bb785994dab543f20f5b57236ae000104a9d2c7ca3201d0511ab3a364d850",
+      "transformed": false
+    },
+    "client/src/colosseum_client/rover_ui_static/leaflet/leaflet.js": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/rover_ui_static/leaflet/leaflet.js",
+      "sha256": "db49d009c841f5ca34a888c96511ae936fd9f5533e90d8b2c4d57596f4e5641a",
+      "transformed": false
+    },
+    "client/src/colosseum_client/rover_ui_static/leaflet/leaflet.css": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/rover_ui_static/leaflet/leaflet.css",
+      "sha256": "a7837102824184820dfa198d1ebcd109ff6d0ff9a2672a074b9a1b4d147d04c6",
+      "transformed": false
+    },
+    "client/src/colosseum_client/rover_ui_static/leaflet/images/layers-2x.png": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/rover_ui_static/leaflet/images/layers-2x.png",
+      "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf",
+      "transformed": false
+    },
+    "client/src/colosseum_client/rover_ui_static/leaflet/images/marker-icon.png": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/rover_ui_static/leaflet/images/marker-icon.png",
+      "sha256": "574c3a5cca85f4114085b6841596d62f00d7c892c7b03f28cbfa301deb1dc437",
+      "transformed": false
+    },
+    "client/src/colosseum_client/rover_ui_static/leaflet/images/layers.png": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/rover_ui_static/leaflet/images/layers.png",
+      "sha256": "1dbbe9d028e292f36fcba8f8b3a28d5e8932754fc2215b9ac69e4cdecf5107c6",
+      "transformed": false
+    },
+    "client/src/colosseum_client/rover_ui_static/leaflet/images/marker-shadow.png": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/rover_ui_static/leaflet/images/marker-shadow.png",
+      "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da",
+      "transformed": false
+    },
+    "client/src/colosseum_client/rover_ui_static/leaflet/images/marker-icon-2x.png": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/src/colosseum_client/rover_ui_static/leaflet/images/marker-icon-2x.png",
+      "sha256": "00179c4c1ee830d3a108412ae0d294f55776cfeb085c60129a39aa6fc4ae2528",
+      "transformed": false
+    },
+    "client/tests/test_roboeval_protocol_compat.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_roboeval_protocol_compat.py",
+      "sha256": "68d27d6f35ff416078d84b48006f710607929f98cb9c6d93d3fbc223aa5a4209",
+      "transformed": false
+    },
+    "client/tests/test_action_evidence.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_action_evidence.py",
+      "sha256": "3a5a4920f485376fffa46c6138baa9b6b9d2f84d0a4f7979b7a209375e5c7b8e",
+      "transformed": false
+    },
+    "client/tests/test_lossless_policy_images.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_lossless_policy_images.py",
+      "sha256": "9d8ea1c1b48552feeafa6d31093c468abeb13365e36cf3b6cd65be686f8df02b",
+      "transformed": false
+    },
+    "client/tests/test_continuous_recording.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_continuous_recording.py",
+      "sha256": "c600eb196b08b4719f7135f2c0c5d93afa857ce96db9a015f1b00ae189e1ac49",
+      "transformed": false
+    },
+    "client/tests/test_yam2_alias.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_yam2_alias.py",
+      "sha256": "177ac1d03463f4bd991434edac53980093bf14e28db541dc6fbc74838332400a",
+      "transformed": false
+    },
+    "client/tests/test_rover_ui.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_rover_ui.py",
+      "sha256": "51e104daada19a82ed4e5d9ae7d9dec30addd196c0fbff08c9a076559a8d5a0a",
+      "transformed": false
+    },
+    "client/tests/test_continuous_client_contract.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_continuous_client_contract.py",
+      "sha256": "8ff98f6f358f587cc817e1c03ad161cc5c42b2b10d1748169af5513fb6fde930",
+      "transformed": false
+    },
+    "client/tests/test_task_selection.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_task_selection.py",
+      "sha256": "46be4029e35a3ab7480790c0579e6a29d908054ed31aa08519c73ac3d24c17fd",
+      "transformed": false
+    },
+    "client/tests/test_client.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_client.py",
+      "sha256": "7827c80febf7976e972968ff3c227fefd083e9c7056bf2802c315abdf3aed11b",
+      "transformed": false
+    },
+    "client/tests/test_direct_upload.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_direct_upload.py",
+      "sha256": "2a3acd9e1d37cf880bf51c1b97422355200168040f04d8604b2558dd5f3fd0a2",
+      "transformed": false
+    },
+    "client/tests/test_training_delivery.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_training_delivery.py",
+      "sha256": "eafde9fe21d6d6b7bc7e33d69a2421968772d810ebf7d34c583f94777a6f22ac",
+      "transformed": false
+    },
+    "client/tests/test_calibrate_yam_gripper.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_calibrate_yam_gripper.py",
+      "sha256": "f11d4dccfff2c2079013ff3f3913bb93cdf92d291d6f718907cb602f8fb27c53",
+      "transformed": false
+    },
+    "client/tests/test_roboeval.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_roboeval.py",
+      "sha256": "cecfec6a4bc15efdb00e862731344df6ddb1f8542c61bc11b9610a2587cead24",
+      "transformed": false
+    },
+    "client/tests/test_dual_rate_export.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_dual_rate_export.py",
+      "sha256": "ea172420518c97b8bb84d6a94d03eed9947d9aa5017a7b4df7e6504441e9bd26",
+      "transformed": false
+    },
+    "client/tests/test_feedback_history.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_feedback_history.py",
+      "sha256": "ebf06ac0de98288ff3a928473fe3e52f3414ef1ede1967ded3dfc99f54c4b9ed",
+      "transformed": false
+    },
+    "client/tests/test_roboeval_feedback.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_roboeval_feedback.py",
+      "sha256": "e6a99122160ca3e3f33b3ebf6b03a759605460130b5633427f880bb380b9f0f4",
+      "transformed": false
+    },
+    "client/tests/test_recorded_model_identity.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_recorded_model_identity.py",
+      "sha256": "7e39fbb2fc7f9162220886f8721a6fd1865c9441952ebe8d98adb620e3f5e1b3",
+      "transformed": false
+    },
+    "client/tests/test_yam.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_yam.py",
+      "sha256": "9b09c837b9b30d2921c38f478259ef2a824ec6c347eb9c98154444a1da960f2e",
+      "transformed": false
+    },
+    "client/tests/test_continuous_export.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_continuous_export.py",
+      "sha256": "eeb8f415d4a4b10a8d83b792301edc17486988ee450776cda09ec9391c700174",
+      "transformed": false
+    },
+    "client/tests/test_local_compat_integration.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_local_compat_integration.py",
+      "sha256": "2ece6ad313b66257612dba82f571499e2527a9ff562d7772ceaa62e83d1ae798",
+      "transformed": false
+    },
+    "client/tests/test_merge_local_policy.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_merge_local_policy.py",
+      "sha256": "6115c5924e84f0c489c5651b02a9074ea34582d672756740191c3be1addb61b3",
+      "transformed": false
+    },
+    "client/tests/test_so101_eef_control.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_so101_eef_control.py",
+      "sha256": "dcbf42cb0d88cd09fde6cfa194f493ea96eb2ef88b9508d4d07d4868034a010e",
+      "transformed": false
+    },
+    "client/tests/test_resolution_restore.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_resolution_restore.py",
+      "sha256": "03b2df1b5c9b8c1ff29e1c5748510bc34c16706cf5bc56be238aaf9c3e7d3d82",
+      "transformed": false
+    },
+    "client/tests/test_optional_recording.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_optional_recording.py",
+      "sha256": "624d4842066407d87fc6f77fd0e21848ad6f25dc9c9d0daa9bb0c9c08fc6e7a6",
+      "transformed": false
+    },
+    "client/tests/test_roboeval_shared.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_roboeval_shared.py",
+      "sha256": "ac0294da4c6a6bc9683b4a3390d15df2f0fd77fcfa1d136ee5c56afb7286e91f",
+      "transformed": false
+    },
+    "client/tests/test_robot_interface.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_robot_interface.py",
+      "sha256": "4acf37301e7491d61134a96c2ca0ca49b4bb41bae9609fb9dcc8ecfa12ef5536",
+      "transformed": false
+    },
+    "client/tests/test_local_policy.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_local_policy.py",
+      "sha256": "ca28445fbd235fa3a9233ee2c7bf2a7b92a85f997fdb030101c86087eb490a40",
+      "transformed": false
+    },
+    "client/tests/test_dataset_upload.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_dataset_upload.py",
+      "sha256": "9a3ba31d952ccb4bc1695a70b91aad59ce4c5b9e24983700fb118e45cf97328e",
+      "transformed": false
+    },
+    "client/tests/test_llm_credentials.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_llm_credentials.py",
+      "sha256": "e3c395662c55d6eee97d26a83c5a92f6bbfa412a6564a5e0f9ae3dc4bbb448c3",
+      "transformed": false
+    },
+    "client/tests/test_yam_eef_adapter.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_yam_eef_adapter.py",
+      "sha256": "3e5a555ad2bb9f7b9a7e6f6a95dee77f7d1284befcb07a80f6898cc028e50601",
+      "transformed": false
+    },
+    "client/tests/test_continuous_feedback_recovery.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_continuous_feedback_recovery.py",
+      "sha256": "a3d78e31ee7a6745fafbfbf3db38f512d74b846ecca3bcbfb1820acfd07c7c87",
+      "transformed": false
+    },
+    "client/tests/test_robot_thread.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_robot_thread.py",
+      "sha256": "0461a5c379b1ec192724fe87b498f8f8c14512df9a736d6f8507d097098470b9",
+      "transformed": false
+    },
+    "client/tests/test_droid_robot.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_droid_robot.py",
+      "sha256": "d704574549d066ed03b87e98790405f8062cd7dd522dc709385243372997299c",
+      "transformed": false
+    },
+    "client/tests/test_robot_runner.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_robot_runner.py",
+      "sha256": "dda1bc2d21bc57a6595dd2f2cd9fff71213af56967bd48cec04f35fe9861e4f7",
+      "transformed": false
+    },
+    "client/tests/test_evaluation_resume.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_evaluation_resume.py",
+      "sha256": "982417c876d6f71eef82f77061d75fa7604ffd7eb09754070ed40890ecec09c9",
+      "transformed": false
+    },
+    "client/tests/test_history_sampler.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_history_sampler.py",
+      "sha256": "0c90311c9cb13412fdfb355433b865c57d5ba5dedc1ae71e0a9f0b7af5ba54d8",
+      "transformed": false
+    },
+    "client/tests/test_action_batch_recording.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_action_batch_recording.py",
+      "sha256": "a395711bf471b06db59a2d67e58d93eeffb69449d699d4b79853e214e0dde996",
+      "transformed": false
+    },
+    "client/tests/test_receipt_alignment.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_receipt_alignment.py",
+      "sha256": "4c4cbbbc95b777514a00ffb59aba64185831a5e51894e1823f7cdbda1d5a3cd1",
+      "transformed": false
+    },
+    "client/tests/test_site_upload_selection.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_site_upload_selection.py",
+      "sha256": "99314081406d17b7ca097533da03abd123f2dfa6138d35f1e1f3088758f8b5b1",
+      "transformed": false
+    },
+    "client/tests/test_b6_structured.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_b6_structured.py",
+      "sha256": "406909705281e03817c6006ebe6d853b3653e9eccdcbde4484d90249aec4ab39",
+      "transformed": false
+    },
+    "client/tests/test_so101.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_so101.py",
+      "sha256": "7f73e62dbebc36228bb840c3a5c54982c8d962f0d236171a137b62a087c3d222",
+      "transformed": false
+    },
+    "client/tests/test_continuous_acceptance.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_continuous_acceptance.py",
+      "sha256": "e330ce8a53232d663d1cd1625ec3848d44ff14e8d04a2da5d1a593d34b0a8cdb",
+      "transformed": false
+    },
+    "client/tests/test_robot_config.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_robot_config.py",
+      "sha256": "c6ae9efbd151aa80ba2a14fa31c9f57a6f9b1368a0aac524c0f759babf92976b",
+      "transformed": false
+    },
+    "client/tests/test_lerobot_export.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_lerobot_export.py",
+      "sha256": "e2efea43804e773532de2cfcd3ce74f4bc376bf55aeaebe1bc7891a58d2bb1b0",
+      "transformed": false
+    },
+    "client/tests/test_state_age_policy.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_state_age_policy.py",
+      "sha256": "87f3fd6d21b00a1e7f5fcff6dc3d85899db2bd1b6936d0ce2a0fb8b7659953c7",
+      "transformed": false
+    },
+    "client/tests/test_hub_upload.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_hub_upload.py",
+      "sha256": "97122a768ee89ba4a786cbc38157099db96ee45f9bd60ebf6ca9b3b228a728ee",
+      "transformed": false
+    },
+    "client/tests/test_adapters.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_adapters.py",
+      "sha256": "0c54bba4ad82159ed3ebb519b30a04443dce355e0e20fcf9dc9bcfa927e3d6c6",
+      "transformed": false
+    },
+    "client/tests/test_recording.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_recording.py",
+      "sha256": "f91d41f12661e4e6d87736f8b893e7160bac5655bc375050f1517ddfe2486da3",
+      "transformed": false
+    },
+    "client/tests/test_earth_rover_mini_plus.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_earth_rover_mini_plus.py",
+      "sha256": "dd487d1f1ea53b90e80999a22c772b5d84999b049e4ae5663c5fe16f376c00be",
+      "transformed": false
+    },
+    "client/tests/test_eef_trial.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_eef_trial.py",
+      "sha256": "95217e43a10260610bb17c425552d06e7c41fd29286db9c35750d480ffbc248d",
+      "transformed": false
+    },
+    "client/tests/test_roboeval_compact.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_roboeval_compact.py",
+      "sha256": "639b02a71069d624a3c9b5c7a09a847cbe11f56507fe6884864dd9a4dda20fb4",
+      "transformed": false
+    },
+    "client/tests/test_dataset_paths.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_dataset_paths.py",
+      "sha256": "f01a30be56d130a5a2c5b6be3be936414b9c600043b2568041738194536fd9d2",
+      "transformed": false
+    },
+    "client/tests/test_stop_recording.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/test_stop_recording.py",
+      "sha256": "7cd6bc19a6f463202fab0c420eec4312fdb1f60a560a03500161e8a733d237b9",
+      "transformed": false
+    },
+    "client/tests/fixtures/protocol/site_colosseum_pb2.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/tests/fixtures/protocol/site_colosseum_pb2.py",
+      "sha256": "6d4739b74693071d12999539e00714d2ca91dfd1a021a49dc8b22149b433f1f0",
+      "transformed": false
+    },
+    "client/scripts/calibrate_yam_gripper.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/scripts/calibrate_yam_gripper.py",
+      "sha256": "b62dedc47110adec17f0aa163be0fc11e9d56fa776206268b8b90266b25e5e9c",
+      "transformed": false
+    },
+    "client/scripts/eval_gui.html": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/scripts/eval_gui.html",
+      "sha256": "9bd7b52e66f31d26a1541fcae9e5f247474df444dba531293d1ae55eee008bcf",
+      "transformed": false
+    },
+    "client/scripts/eval_gui.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/scripts/eval_gui.py",
+      "sha256": "523b7c34c4bb606d36cac4744d8df4cd3ff2ee048f51c520fc7cbd888d1d50bd",
+      "transformed": false
+    },
+    "client/scripts/auto_upload.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/scripts/auto_upload.py",
+      "sha256": "a295a06945e5dbc6c2925db676e971eb909f32c1361985f86c0583b79b2291ad",
+      "transformed": false
+    },
+    "client/scripts/earth_rover_link_check.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/scripts/earth_rover_link_check.py",
+      "sha256": "77e0aa7022a6b79b0cfb701562820cde1026b839384399c94638ef28422b0a61",
+      "transformed": false
+    },
+    "client/scripts/review_evals.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/scripts/review_evals.py",
+      "sha256": "0d0b877cb2819f27eb49d9f0d61a55940538b36a09785798beaeb2c84913222b",
+      "transformed": false
+    },
+    "client/scripts/record_evals.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/scripts/record_evals.py",
+      "sha256": "2f6e4803a57e4ad431fd6f5a64e2a1718d110c25e442b05751dcfe7dc17b090c",
+      "transformed": false
+    },
+    "client/proto/colosseum.proto": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/proto/colosseum.proto",
+      "sha256": "a1c620442b74de1673a353600210b1705a715bf4ce47dd69b232a422c760af6f",
+      "transformed": false
+    },
+    "client/configs/robot.yam.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/configs/robot.yam.yaml.example",
+      "sha256": "7c0b233be35c55ec0f43fe9e37c5d9c9b70fddf1d5d8376736bc2b6c18a8767d",
+      "transformed": false
+    },
+    "client/configs/robot.yam-eef-llm.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/configs/robot.yam-eef-llm.yaml.example",
+      "sha256": "295d29bdaefc74e9182b5b3bf118efc7e08ec9fbdd962536442360415ffe3ce8",
+      "transformed": false
+    },
+    "client/configs/robot.earth_rover_mini_plus.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/configs/robot.earth_rover_mini_plus.yaml.example",
+      "sha256": "8ddc50ed60ad07199da4047c7764ed03ed8e2e0324d4df346749fea6bea0c82d",
+      "transformed": false
+    },
+    "client/configs/robot.yam-joint-llm.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/configs/robot.yam-joint-llm.yaml.example",
+      "sha256": "5feb6b4ec1536e1a8809144a8f73fb948b1662fcb98ad924fd6a7a66b833abdb",
+      "transformed": false
+    },
+    "client/configs/robot.so101.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/configs/robot.so101.yaml.example",
+      "sha256": "dac3d3f8b53618211a4f39bf3d05853debd80c79f341fe6006133d327b714b25",
+      "transformed": false
+    },
+    "client/configs/robot.so101.eef.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/configs/robot.so101.eef.yaml.example",
+      "sha256": "d5d00870050d00f522e1b0ad2cd8b833d14629a2042117c5f91a72c34d00d6f3",
+      "transformed": false
+    },
+    "client/configs/robot.open-local-eval.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/configs/robot.open-local-eval.yaml.example",
+      "sha256": "c992ef0e1eacd53d27964b754669bac652ef7ac670a945118b46d0551a0ddbe7",
+      "transformed": false
+    },
+    "client/configs/robot.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/client/configs/robot.yaml.example",
+      "sha256": "cee7ca13afb386e995cdae4f2248864bcc159242c6a014a01b4552367f05cc8c",
+      "transformed": false
+    },
+    "policy/pyproject.toml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/pyproject.toml",
+      "sha256": "20e93d8f5d31958a873eb291cdd5b0dbcc486f5e13c660343a859d15da7caf2f",
+      "transformed": false
+    },
+    "policy/uv.lock": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/uv.lock",
+      "sha256": "45c5ad50b45663b7500c9dff65bf83e8d6dc69a20541625ec4cc2cf37566b6da",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/local_protocol.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/local_protocol.py",
+      "sha256": "41ca9fa4657c26eb8b12000b2616133aa3ebb53e9a1f6ad6edbbabbf30394937",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/sdk.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/sdk.py",
+      "sha256": "62d56bb08cbed9950fc2335ce23717b02f3ea1871e783618821ce9175ba5b7ba",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/yam_g05.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/yam_g05.py",
+      "sha256": "ec87fd97af43324d14a48ecef47ddea2c86f63f12809386577e4a6795181cbc0",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/model_loading.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/model_loading.py",
+      "sha256": "ee6fd7c099f9665fc7b1e8b64397cf6a84931de1f79abcda1aec71dbc2abf4fe",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/so101_lingbot.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/so101_lingbot.py",
+      "sha256": "ce49014c27ce4ab5aca323e32121d71e7b65397d7627457dc6bb6c814f998f1c",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/demo_actions.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/demo_actions.py",
+      "sha256": "5c4dcec47d757184d0d759c9a3b6d55280d0abc69452a0c178d9d6e10cb25614",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/sync_sdk.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/sync_sdk.py",
+      "sha256": "9aa4e092897fa3a51617fe01054f41ede8bec13cfff8927c6d53f3d94a641a0c",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/action_plan.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/action_plan.py",
+      "sha256": "155d4b601a0e64b765ca8a55a05a25affa6d0660a80da86322e4127807bce6fb",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/numpy_wire.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/numpy_wire.py",
+      "sha256": "0eeede127588b47920b813fc1404e8c48aa7325d21c3616b167e80cde658fb57",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/local_runtime.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/local_runtime.py",
+      "sha256": "f3fbd72c557785d7ba079c4fbd00d0b24089b6be38d02cf6b1c812b729128189",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/pi05_contract.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/pi05_contract.py",
+      "sha256": "88f7892ad030471dd4d820035fb3dd50e3a50a072e449ddf839bcb1ca6ac2312",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/so101_groot.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/so101_groot.py",
+      "sha256": "1b2381e5a7f0a18f25780979c8c299d2caa6e378ee67c20eff661b38145013d3",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/local_server.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/local_server.py",
+      "sha256": "882e80cbff182e82e4d8bd34d7f9bbf5240b2bb3aa2963d2989025e55f274075",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/local_verify.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/local_verify.py",
+      "sha256": "efdf1c85809a68d2ac987102ce1ae8e56d7bf041142f742253a25d78adb861fc",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/colosseum_pb2.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/colosseum_pb2.py",
+      "sha256": "48459e3ca46e1a3a99a25bc17b0b7712cecc06afc813da27ae30cfe83f3cff5a",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/yam_groot.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/yam_groot.py",
+      "sha256": "6f7edc7b0720cadd81adbf7b5cac156651783a186a24bd2c3c766ff2473fe3fe",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/yam_lingbot.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/yam_lingbot.py",
+      "sha256": "588e8247daa15376ccb2883aab1682529d6e00c7f4cc6156ef2f83ec64417ef6",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/__init__.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/__init__.py",
+      "sha256": "0a43a97564d2056549e53ac6b932c6e09db685d1ebb6f40c4f3b73de428dc2cf",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/cli.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/cli.py",
+      "sha256": "3a492646b36a2c947c01da07e4158294925d171c33c8e1fcea4a9c0f1709f554",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/yam_pi05.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/yam_pi05.py",
+      "sha256": "a92d8e27b2f3796c50464c5064eb875a37bb7a7ed3010ed86fe7eee88aa5ffc3",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/so101_pi05.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/so101_pi05.py",
+      "sha256": "7f203d4d6e945e562d28b09eeb501c10a429b0e4c0c6138d926395055b8802c0",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/rover_sdk_bridge.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/rover_sdk_bridge.py",
+      "sha256": "1e31b0f163bca258e440d8e1700c53b9c25a1759c71d5671fd40837626ab0263",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/server.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/server.py",
+      "sha256": "88ee6d7312e182d0689ab2bc50add841c7b7ae5be28525a9915e53a9cc2281f8",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/droid_backend.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/droid_backend.py",
+      "sha256": "a228031886de8f7ffd596c5b5ec899b8ee5d4a309813ba0577350e0d350aba7f",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/model_service.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/model_service.py",
+      "sha256": "0a394f5cf25e00b80bca81cff1b3f07e423daa68f5a3485b7a2972e99b96c391",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/tensors.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/tensors.py",
+      "sha256": "be92cc7403b7a013d20299cada3729367b86970ba10302083a7caef3b1ebe58c",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/backends/llm_transport.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/backends/llm_transport.py",
+      "sha256": "86b4b14381c9a51053752b9d9219f1398a53d72b371c725da7cec6a08e25ae00",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/backends/droid.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/backends/droid.py",
+      "sha256": "91e1e45081cf028b6cbd77facdac21a47654f53fe84738d4111c68250868bd5e",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/backends/test_backend.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/backends/test_backend.py",
+      "sha256": "9e0e9b87acdf22766225231f74d6ebfe8550557d0abd3f2273f07cbd3c41b451",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/backends/router_eef_tool.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/backends/router_eef_tool.py",
+      "sha256": "cd6235da39bc2e10d815731570f0214e83a08e1dd8f9d6d021fd9970c05e4458",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/backends/base.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/backends/base.py",
+      "sha256": "385eaf3918c503e541c22de310d8ae79b4581332c6af3790642d6bb43507676d",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/backends/inspect_agent.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/backends/inspect_agent.py",
+      "sha256": "bfc347bb3328c683356758a16f2652aa23a8cba28671ee9967d22452eebb2c73",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/backends/dreamlabs.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/backends/dreamlabs.py",
+      "sha256": "59301482cfb8741aa7fea32aef0cf7b3c22a4d05cd6c0a7beaf620baee5fa576",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/backends/auto.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/backends/auto.py",
+      "sha256": "9c2b57bcb5ec75eb30c515821e211962eaf29121407d6bdafdcba304c20c6450",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/backends/__init__.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/backends/__init__.py",
+      "sha256": "8c0f09526fef040cc4c52b9cff9176d4fe96ed401c61eb8c92cfda4afd9958c8",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/backends/vla.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/backends/vla.py",
+      "sha256": "3f169489296e99274f57cf0b60cddd90d2a832ca830511c287aa03ab797fa1c6",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/model_adapters/so101_vla.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/model_adapters/so101_vla.py",
+      "sha256": "549e562f5945cee1b19f95a864fa04b648c387b9daf8358168fc3042ae01877c",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/model_adapters/observation.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/model_adapters/observation.py",
+      "sha256": "b051a0e3a873b341b66b8bf8546b2347c92c822a17ff8dfda44ec00fd3b63cf6",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/model_adapters/yam_vla.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/model_adapters/yam_vla.py",
+      "sha256": "8d7d483577fc29550ed1adfc3fff696e1d2674ff6ebc600c6f9d2655dd6c7986",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/model_adapters/franka_vla.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/model_adapters/franka_vla.py",
+      "sha256": "7948fc5d930085dd92edfc6a5db17be004ba5d6047b7eb1349288a5e1d04a10a",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/model_adapters/robots.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/model_adapters/robots.py",
+      "sha256": "19ea1383a2a65409797e607cd596154f8ab7af1e0cb028fbbd369e0282493c2f",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/model_adapters/__init__.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/model_adapters/__init__.py",
+      "sha256": "cf0215435b918afcd90eab86576655b8921afeec8cb9b7a985a92cf02fd369d2",
+      "transformed": false
+    },
+    "policy/src/colosseum_policy_server/model_adapters/bounds.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/src/colosseum_policy_server/model_adapters/bounds.py",
+      "sha256": "0f7d7669fc73be91d23f31bf4ec843441eb42eeea7122b2709d053a73a3ac2f6",
+      "transformed": false
+    },
+    "policy/tests/test_yam_g05.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_yam_g05.py",
+      "sha256": "9abdb18b2b311aea989d88b5ac37eaa2640dda232c2844296eee97da94a5f623",
+      "transformed": false
+    },
+    "policy/tests/test_inspect_so101_joint.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_inspect_so101_joint.py",
+      "sha256": "a495f2aedc72c5d655a7b35175e96d8d7751100bdfd0f537b6dac4c315ec03ec",
+      "transformed": false
+    },
+    "policy/tests/test_rover_sdk_bridge.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_rover_sdk_bridge.py",
+      "sha256": "771f5ab6c4ea40d87cc6decb975a32024caa3cac0dd3f5c863ce6fc0b3493f0c",
+      "transformed": false
+    },
+    "policy/tests/test_yam_groot.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_yam_groot.py",
+      "sha256": "bc13de4f9a50ab1d21b125815333bbb4d128cea0efc71e1d66fce6f3ea1723dd",
+      "transformed": false
+    },
+    "policy/tests/test_yam_lingbot.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_yam_lingbot.py",
+      "sha256": "98f6b1f503a9ada9fcf070e91372d43c0036444c91f51ee1c55a39a968c151b5",
+      "transformed": false
+    },
+    "policy/tests/test_loopback.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_loopback.py",
+      "sha256": "d61e536771c20d8301c786c598396bdc430c8bd55f557c75d324c1ca0b14da0e",
+      "transformed": false
+    },
+    "policy/tests/test_pi05_contract.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_pi05_contract.py",
+      "sha256": "61567dd0933a01a6d5377f3d200489dc14841bba32e2c977ec806e26fcbe3331",
+      "transformed": false
+    },
+    "policy/tests/test_observation_state.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_observation_state.py",
+      "sha256": "42508f07bab6900deec23bcafe172ab506e5ef7d48269954109fc9b818f909ce",
+      "transformed": false
+    },
+    "policy/tests/test_local_verify.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_local_verify.py",
+      "sha256": "58d29283a064d8036df6803f1706def20bc48398035ac4adbb70a57585680b1d",
+      "transformed": false
+    },
+    "policy/tests/test_droid_backend.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_droid_backend.py",
+      "sha256": "356dfa481e61e3c2279a76eeaf8a2384be9ac4e008e952ff6f5e90837d71032c",
+      "transformed": false
+    },
+    "policy/tests/test_llm_eef_contract.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_llm_eef_contract.py",
+      "sha256": "502961c1235bad27f5d99b02bf6f0f67ec803164b2d5d0901a122a6faf43b452",
+      "transformed": false
+    },
+    "policy/tests/test_sdk.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_sdk.py",
+      "sha256": "2541e13bae79823f62fbe39756bd4154335bd4ef3a2ffa70add4fc0921e4d0d5",
+      "transformed": false
+    },
+    "policy/tests/test_inference_routing.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_inference_routing.py",
+      "sha256": "55cbf5be64ded045c22095438c74f008a095818399d87e4d5f8955b83ebb6a06",
+      "transformed": false
+    },
+    "policy/tests/test_so101_backend.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_so101_backend.py",
+      "sha256": "56abf8db0df35612d777a030f7f7f7327ed68e8d567e6fe4fed5ddf41943e97c",
+      "transformed": false
+    },
+    "policy/tests/test_png_observation.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_png_observation.py",
+      "sha256": "9a0d1d5bd609796c3dfaf9b910da616f911793fc6d7d179a2d12619a2decf51a",
+      "transformed": false
+    },
+    "policy/tests/test_inspect_agent.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_inspect_agent.py",
+      "sha256": "4046ee45e8dfb538d205c13568e305868670b498221f89492c9327142f822d0d",
+      "transformed": false
+    },
+    "policy/tests/test_sync_sdk.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_sync_sdk.py",
+      "sha256": "4ba08cd28a9fb05d078e49d694d009a04dd2d003e2a43a54305e09f9a092b2a6",
+      "transformed": false
+    },
+    "policy/tests/test_roboeval_actions.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_roboeval_actions.py",
+      "sha256": "a6ad175251a1bfa81d29bad030333e75dafc088ef9a706c064654d24b401532c",
+      "transformed": false
+    },
+    "policy/tests/test_local_runtime.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_local_runtime.py",
+      "sha256": "b02252b8fb5eb7fdb92c5e1948ae09e26b6b910057f657a877861dd87bd9244f",
+      "transformed": false
+    },
+    "policy/tests/test_recording_evidence.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_recording_evidence.py",
+      "sha256": "86361b05db95192d3e43b53b15df85f629772e71b3eea0be2f7b5f348d0812c0",
+      "transformed": false
+    },
+    "policy/tests/test_dreamlabs_recovery.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_dreamlabs_recovery.py",
+      "sha256": "418bc9df8e1a211b90810af743959d854b5404112764cb0bc1ee3141b1942ec7",
+      "transformed": false
+    },
+    "policy/tests/test_demo_actions.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_demo_actions.py",
+      "sha256": "895c172214c4f85f2fffc00bc0bd48369d5fe597f0df7328a2f276355e22c00e",
+      "transformed": false
+    },
+    "policy/tests/test_local_supervisor.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_local_supervisor.py",
+      "sha256": "c21920dbbeed0f08decf21ed43a378dd9652c9ca9b7a506f605eeaae7fb5d9b1",
+      "transformed": false
+    },
+    "policy/tests/test_yam_pi05.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_yam_pi05.py",
+      "sha256": "85e492bea1bd9192674de1ab927d8b6639164bb24f047ddc204c6ca1afbfb3a7",
+      "transformed": false
+    },
+    "policy/tests/test_model_workers.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_model_workers.py",
+      "sha256": "ef5e2393c8b12126d2b9e6260a2be033da2d78ff81f2b72a53aa86db03bfddbe",
+      "transformed": false
+    },
+    "policy/tests/test_yam_backend.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_yam_backend.py",
+      "sha256": "44960ac959b0eac587cdda45b82a0d5cf3b5c76da8938fe3f7158ba0d7c0eb1e",
+      "transformed": false
+    },
+    "policy/tests/test_inspect_so101_eef.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/test_inspect_so101_eef.py",
+      "sha256": "a4ba99a4d60af99c7d609bcc636f09d5720e3911fde4110f7232ec28976e0c3c",
+      "transformed": false
+    },
+    "policy/tests/fixtures/pi05_yam_config.json": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/fixtures/pi05_yam_config.json",
+      "sha256": "89bde5f0fd092ad94996be7c494376b87658ccb77aaeb68a0b50bfdc59043124",
+      "transformed": false
+    },
+    "policy/tests/fixtures/molmo_yam_native_bf16.txt": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/fixtures/molmo_yam_native_bf16.txt",
+      "sha256": "9c859a8ffcaf955ae27b23f46d59a70e3956dbb78a63c378ff42d500bd5e8477",
+      "transformed": false
+    },
+    "policy/tests/fixtures/g05_yam_config.yaml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/fixtures/g05_yam_config.yaml",
+      "sha256": "827f22351e1426b729ecfda04e785af4835f77ff6d48f04fd3ed1c978ab4f119",
+      "transformed": false
+    },
+    "policy/tests/fixtures/lingbot_yam/robot.yaml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/tests/fixtures/lingbot_yam/robot.yaml",
+      "sha256": "be8f8118f08434a3f034cb83ccfd0fe45590d4e0a8432b19108ee4791a9c00f7",
+      "transformed": false
+    },
+    "policy/scripts/check_yam_worker.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/scripts/check_yam_worker.py",
+      "sha256": "8aad98438f3974b1ed3d2b2118c60cfcec2c613a660558b2489fade9a55e674f",
+      "transformed": false
+    },
+    "policy/proto/colosseum.proto": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/proto/colosseum.proto",
+      "sha256": "32134d19efe974fe8b85c9b02a7a05dca3b21ee55bcdd52e0b7742bf3198232d",
+      "transformed": false
+    },
+    "policy/configs/local-runtime-yam-g05.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/configs/local-runtime-yam-g05.yaml.example",
+      "sha256": "42833bf5b33c27a065fb2d1493c63b7ae2171bf963bf04e5d3d05eb9ae9785eb",
+      "transformed": false
+    },
+    "policy/configs/local-runtime-yam-agent.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/configs/local-runtime-yam-agent.yaml.example",
+      "sha256": "8b9797afb85be7d592ad2a7bae8b37f7134a7eaf5a05c0be2a1c8f2234ae4e78",
+      "transformed": false
+    },
+    "policy/configs/local-runtime.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/configs/local-runtime.yaml.example",
+      "sha256": "16a05f299d9506103a76b26384b3b2c29e9190dc48cbd6a1d0953873e7838034",
+      "transformed": false
+    },
+    "policy/configs/local-runtime-yam-pi05.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/policy/configs/local-runtime-yam-pi05.yaml.example",
+      "sha256": "daa33727676f5d9febfb14bed17388d7c07a276139a01dafb890064a2562306b",
+      "transformed": false
+    },
+    "ui/store.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/store.py",
+      "sha256": "0989fa6fc50d904b3eee0fdc29cacce91f620241b2e7989d78df3d7927c276d2",
+      "transformed": false
+    },
+    "ui/eval_gui.html": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/eval_gui.html",
+      "sha256": "b5b23894e1cd043965dbcb95fafd78666ebf58fd7bed47121638d3a1da6a3c17",
+      "transformed": false
+    },
+    "ui/hub.html": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/hub.html",
+      "sha256": "e2cacb5e953dad725f6d1ac1612731fa6faa27358a4bfcb011ad52ca05bd5681",
+      "transformed": false
+    },
+    "ui/app.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/app.py",
+      "sha256": "6c17ee12370c8b6743c8039b515eec581cc7afbec41d4a05ee2e59eba92d87bf",
+      "transformed": false
+    },
+    "ui/station.js": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/station.js",
+      "sha256": "edea796b2146ca9cacfbbf48b9ed6c7a24633e40ca151e820ca67fdf80363ca8",
+      "transformed": false
+    },
+    "ui/bridge.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/bridge.py",
+      "sha256": "3395a9439fb61ac29170a09263a0acfa2f38eac6722bed41c1c5606cc5549b1b",
+      "transformed": false
+    },
+    "ui/ui_diagnostics.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/ui_diagnostics.py",
+      "sha256": "4e3542d6857be3b22a8677eef6ab3b14a9da60447e41f8b51b5b4854c6f510f2",
+      "transformed": false
+    },
+    "ui/worker.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/worker.py",
+      "sha256": "c07ec712b84350d85227429256b56512121369c065036260430114a8fec9ac95",
+      "transformed": false
+    },
+    "ui/scene_settings.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/scene_settings.py",
+      "sha256": "5556fbfa301ce4a147c96f0c28c56068ce5186abb92363d6168e9a9a72c9bee7",
+      "transformed": false
+    },
+    "ui/client_gui_maintenance.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/client_gui_maintenance.py",
+      "sha256": "e0c2de2350787f7116cbdfa9d76dd5f49036acce009c20b6c2648d0b471dc974",
+      "transformed": false
+    },
+    "ui/error_recovery.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/error_recovery.py",
+      "sha256": "866a222f887b94068396481d79d4de2e66c9dfb5e952c65943f106d1f9e1c98a",
+      "transformed": false
+    },
+    "ui/runtime.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/runtime.py",
+      "sha256": "d84dc1c48e4eeb4f774e3197b918a3467c98ed71e9c85225a1d043293971bae6",
+      "transformed": false
+    },
+    "ui/hub.js": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/hub.js",
+      "sha256": "29472e1237f47ebc2e7b85890acd27aeb77aa25783029c0a5f615205070e44bc",
+      "transformed": false
+    },
+    "ui/scene_reference.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/scene_reference.py",
+      "sha256": "cb8fb764a09129a05836d9a17ca5d356127c06972fe8f2224f773b816af2edf4",
+      "transformed": false
+    },
+    "ui/station_hub.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/station_hub.py",
+      "sha256": "51743b16776d4d232aa577d3fc4ed3327f850e31ace98b21c1d6cd0a7b9dfb71",
+      "transformed": false
+    },
+    "ui/evaluation_lock.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/evaluation_lock.py",
+      "sha256": "0b40c14bc2e9ebef2c1ba9e59cd0b48288ad9c3b762a22a101ac5e975a22ce36",
+      "transformed": false
+    },
+    "ui/upstream_core.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/upstream_core.py",
+      "sha256": "8c6b23d48534cb221293351feb009ead761826d745af6d8130d646992812b9dc",
+      "transformed": false
+    },
+    "ui/i18n.js": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/i18n.js",
+      "sha256": "99dbb2df9287c35b3d81876c93f7a3c4a56a89199f13ce137ae4d1c8c9c3f11c",
+      "transformed": false
+    },
+    "ui/task_annotations.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/task_annotations.py",
+      "sha256": "aceaeed72670004d466d9c3fcef4dfa4e432b9dc1b030f38f299adfedb9ed846",
+      "transformed": false
+    },
+    "ui/legacy_host.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/legacy_host.py",
+      "sha256": "4099c51d065c698ede8174eb89163d29f892a87be6fadecd42bfe6796aef141d",
+      "transformed": false
+    },
+    "ui/yam_feishu_sender.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/yam_feishu_sender.py",
+      "sha256": "72db5e848299bfaaba3799d2b71720d28ad40a621d4dcb232a3ede956ffc6fa7",
+      "transformed": false
+    },
+    "ui/FEISHU-CONFIRMATION.md": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/FEISHU-CONFIRMATION.md",
+      "sha256": "514ac3dad38603806be1de027d866e2da70ce6effcfb17f3a14cc72f8fd6308f",
+      "transformed": false
+    },
+    "ui/client_job.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/client_job.py",
+      "sha256": "b96c5c330f4e5306f36fcc2e75a8b8d1374d7619ea13982ae5dc831cf109eb5a",
+      "transformed": false
+    },
+    "ui/station.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/station.py",
+      "sha256": "a5b266d0d6c2ae3828e9435fb1a67baf530932deaa0890cb97c60b99619c9167",
+      "transformed": false
+    },
+    "ui/recording_quality.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/recording_quality.py",
+      "sha256": "8970aa1235eabece0e1671993b52d57a6db907162d4600e8f1d0ba8ded91d480",
+      "transformed": false
+    },
+    "ui/feedback_translation.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/feedback_translation.py",
+      "sha256": "4efa51c2bd6fedca2ee5a8878268326724f047fbb6fc0d46336bafd917844c45",
+      "transformed": false
+    },
+    "ui/submission.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/submission.py",
+      "sha256": "ab7bdab4017f6dc36d9ed430cc3588eca7c4d2a90035c914dab8cbb9c6662722",
+      "transformed": false
+    },
+    "ui/stop_hooks.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/stop_hooks.py",
+      "sha256": "2e8a20e590ea6e1574c1f59329c0a1c5014497ff515fcce474065e745976fc50",
+      "transformed": false
+    },
+    "ui/review_evals.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/review_evals.py",
+      "sha256": "d5f4e0302ffef82842563f7b60eeeea5343b9eb7e1fb8843fee4134ee6ae0ec8",
+      "transformed": false
+    },
+    "ui/feishu_reporting.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/feishu_reporting.py",
+      "sha256": "760fd7990b0d0bbf57d0d358eb747e5cc141b25055f098aaa8e8292408f20d12",
+      "transformed": false
+    },
+    "ui/trial_ui_support.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/trial_ui_support.py",
+      "sha256": "b00cf82517f0613a3622090d0a0ae96b9493c75f1eb0f28e6616d9f39cfe118f",
+      "transformed": false
+    },
+    "ui/tests/test_feishu_confirmation.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/tests/test_feishu_confirmation.py",
+      "sha256": "7a316bdf15159ab4efe9927e327e8af7bbba6fd9f789418fe1e5ae3d71c31791",
+      "transformed": false
+    },
+    "ui/tests/test_trial_ui_support.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/tests/test_trial_ui_support.py",
+      "sha256": "075a0be376d1ac6b6f46d078a43f6c27eeac07994549f5c7314c1289509b1782",
+      "transformed": false
+    },
+    "ui/tests/test_polling.cjs": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/tests/test_polling.cjs",
+      "sha256": "9c4c31cbb9333dfe07c94c8117f09578dec4f550d22cb672a3b9ec5f0aad9e92",
+      "transformed": false
+    },
+    "ui/tests/test_recording_quality.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/tests/test_recording_quality.py",
+      "sha256": "eac3bcb0c281576fddb9b77f8109474b9549661efded29026dcd88e0d951daba",
+      "transformed": false
+    },
+    "ui/tests/test_continuous_review_cameras.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/tests/test_continuous_review_cameras.py",
+      "sha256": "474d9f48f2ba80bd93c39dbd26cbc3f12301f4c6e9be52567ef2bec5c0763ea5",
+      "transformed": false
+    },
+    "ui/tests/test_trial_difficulty.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/tests/test_trial_difficulty.py",
+      "sha256": "feb016887a1e4f9c7a3b462589e15c31c60741158bc6aa93b1db4c9cef3f8ad4",
+      "transformed": false
+    },
+    "ui/upstream/record_evals.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/ui/upstream/record_evals.py",
+      "sha256": "2f6e4803a57e4ad431fd6f5a64e2a1718d110c25e442b05751dcfe7dc17b090c",
+      "transformed": false
+    },
+    "i2rt/setup.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/setup.py",
+      "sha256": "0b378d769dbb2bee75342625146cd2f3d7a625ad572adc56534bd719a87848cf",
+      "transformed": false
+    },
+    "i2rt/pyproject.toml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/pyproject.toml",
+      "sha256": "00300922f8d7d74aa6e48367e3262b4954e2f5627b92d0c96cc7e5b714856289",
+      "transformed": false
+    },
+    "i2rt/i2rt/__init__.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/__init__.py",
+      "sha256": "cbead913fd11bd8e16e657d10762237a4b5da302d7a068a101e99534d0da851f",
+      "transformed": false
+    },
+    "i2rt/i2rt/motor_config_tool/dm_motor_registers.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/motor_config_tool/dm_motor_registers.py",
+      "sha256": "424c8c620c77ce1edb25eef84aa9a0e9698e9594d8f0b3a1d0d098e77da66306",
+      "transformed": false
+    },
+    "i2rt/i2rt/motor_config_tool/ping_motors.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/motor_config_tool/ping_motors.py",
+      "sha256": "5730299baee3ccd301d9e67edee0ee7ed2889409c854b3ca3b646ad4b2f9eae3",
+      "transformed": false
+    },
+    "i2rt/i2rt/motor_config_tool/set_timeout.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/motor_config_tool/set_timeout.py",
+      "sha256": "15bcc598b80325c1a2ff775681b223f13345fd81541ed5c8031d8a119f0eb408",
+      "transformed": false
+    },
+    "i2rt/i2rt/motor_config_tool/set_zero.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/motor_config_tool/set_zero.py",
+      "sha256": "091494314172eb67f3e024be05acb2de7714fbed624a450d4fe209a682f30b17",
+      "transformed": false
+    },
+    "i2rt/i2rt/motor_config_tool/utils.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/motor_config_tool/utils.py",
+      "sha256": "0cb01fdb3d1324316c2e74e9abab9364ddc851f85701e6936e11ea2de606028c",
+      "transformed": false
+    },
+    "i2rt/i2rt/motor_config_tool/tests/test_dm_motor_registers.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/motor_config_tool/tests/test_dm_motor_registers.py",
+      "sha256": "92e24949cce6a3d794e09468fddccc9b3e3ec924e018e7735ee6f909a45d8be8",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/kinematics.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/kinematics.py",
+      "sha256": "7bc66388e643e109d5ab7554f6b87b53fdbb2333552a9240aebc85b2d9c3fec2",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/motor_chain_robot.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/motor_chain_robot.py",
+      "sha256": "3777d4bd0250cafbe5f6b5f70e2ec3d5b04d6d561ae792ba7b85d2a0b1273a09",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/get_robot.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/get_robot.py",
+      "sha256": "32ecdfaabeba45b068fce443dce077ec9129a6578835bbe8d5a33ce59ec14479",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/robot.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/robot.py",
+      "sha256": "3cab7263525e8a4f1275b63c03cb286af18be475bc851404747fde13c5b3176c",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/sim_robot.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/sim_robot.py",
+      "sha256": "001b2d9d37f7e40dafe2991a5937925a6b839ad4663b70b576c0656e8529a95d",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/utils.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/utils.py",
+      "sha256": "d850e9c08915bc9d9323b51ee3532ccf6ec4083d0d6044933492184ee438c493",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/tests/test_robot_variants.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/tests/test_robot_variants.py",
+      "sha256": "938ae95d87d8787778b021a48b49cd91d08cd658d515d5b3e4bbc7aff6e643eb",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/tests/conftest.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/tests/conftest.py",
+      "sha256": "0493010e3414ee8b5a96fafacf84f4d491cce62e422711e8cb370fa00e3f186f",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/tests/test_kinematics.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/tests/test_kinematics.py",
+      "sha256": "afeea1bd6877f7641adf01f389e67265f3d7ed7a5c7a553ee1667172a97a8e7e",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/tests/test_urdf_mjcf_posed_alignment.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/tests/test_urdf_mjcf_posed_alignment.py",
+      "sha256": "5bbd21ea1900e414d77fb0fe03c017ea2cf3364f984c3c5f9dda4160eec0714b",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/tests/test_gravity_comp.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/tests/test_gravity_comp.py",
+      "sha256": "e3f6755423f9c5cc90febfbb73146771b0d874adeded6a8be966befbd8393246",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/tests/test_onshape_normalization.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/tests/test_onshape_normalization.py",
+      "sha256": "3bb7a8d924d24f7ebaaabe1b8b3dbee89c8e2937f200e35f2c47bf7aea6d8c40",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/tests/test_urdf_mjcf_alignment.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/tests/test_urdf_mjcf_alignment.py",
+      "sha256": "183fbdaaabb12b01f3d51ef3fd3f73370f12753129f84a82a090bacc501fa409",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/tests/test_minimum_gello_lag.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/tests/test_minimum_gello_lag.py",
+      "sha256": "c4cef798e3509e16203c9a5f32bb4b722c7f8851b8cd49420ff1bbbee95cd13a",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/tests/test_assembly.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/tests/test_assembly.py",
+      "sha256": "85cf6165f0320ef838d55cd24af5c4c14b55ebea76248d869798dbc1f93a3564",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/tests/test_motor_chain_recording.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/tests/test_motor_chain_recording.py",
+      "sha256": "eb3e6b1af7d71a31206ac9dd1143181ce8732205513e9fcdb6fb5892e40da7ee",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/tests/test_control_interface.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/tests/test_control_interface.py",
+      "sha256": "8e38505d48f1770dc8e66dcdb7b9eaafb6ff444281869b0e84fd377bc4406525",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/config/crank_4310.yml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/config/crank_4310.yml",
+      "sha256": "b1d1c622d3c881a5ee5a9a3c05c9accfa72a38cd9731c645e9194fc30be79928",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/config/yam_teaching_handle.yml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/config/yam_teaching_handle.yml",
+      "sha256": "2867113ff325cd7a358e872231edb9cd2a0b32667c625162ec127f050fb4b70a",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/config/linear_3507.yml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/config/linear_3507.yml",
+      "sha256": "1aaf70750d9e40badddc5dc299151db82019e97ebdd432e8f443f3a0c9cba508",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/config/linear_4310.yml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/config/linear_4310.yml",
+      "sha256": "714bb085fb87054a8889a1e1bb60a818b6a8358e8cc991878d4d98f92a4db4e5",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/config/no_gripper.yml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/config/no_gripper.yml",
+      "sha256": "2867113ff325cd7a358e872231edb9cd2a0b32667c625162ec127f050fb4b70a",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/config/yam_v1.yml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/config/yam_v1.yml",
+      "sha256": "d4ebd6ea4f0846bb16f40832be80a1ddee988451bc0a71b94d8fff2b72626835",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/config/yam_ultra_v2.yml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/config/yam_ultra_v2.yml",
+      "sha256": "70187be88c3af899fa2b99eefac11e53a98906ab861dbd0960f6bfbbae81f89b",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/config/yam_ultra_v1.yml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/config/yam_ultra_v1.yml",
+      "sha256": "85b71936f2dec6abf9cf4f4427ecfff0961c544622f9e35e984def58ed993867",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/config/flexible_4310.yml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/config/flexible_4310.yml",
+      "sha256": "ab9d029b485a0d6fca5f82ddda1f762223207348f5470721eeaea0c4dc178b7a",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/config/big_yam_v1.yml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/config/big_yam_v1.yml",
+      "sha256": "a03f710f0ae3e4b65c0fb08555bd86dd10b4f14ab256556c65f75be9c698e43f",
+      "transformed": false
+    },
+    "i2rt/i2rt/robots/config/yam_pro_v1.yml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robots/config/yam_pro_v1.yml",
+      "sha256": "85b71936f2dec6abf9cf4f4427ecfff0961c544622f9e35e984def58ed993867",
+      "transformed": false
+    },
+    "i2rt/i2rt/flow_base/caster_steering_check.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/flow_base/caster_steering_check.py",
+      "sha256": "f0712072cc9446d54f6a4f7c5fc2607f74e664fc6940bf1514e7ae06708affcc",
+      "transformed": false
+    },
+    "i2rt/i2rt/flow_base/linear_rail_controller.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/flow_base/linear_rail_controller.py",
+      "sha256": "88bebaedbf12dda423208896c52e484f2efb65b1172c84610a5ea68cec9e9430",
+      "transformed": false
+    },
+    "i2rt/i2rt/flow_base/flow_base_controller.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/flow_base/flow_base_controller.py",
+      "sha256": "aba3b3d548eaa6b3b46c3a27233f97df49fb3b1f22ef53fa0aa9cfbdb7d87017",
+      "transformed": false
+    },
+    "i2rt/i2rt/flow_base/flow_base_client.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/flow_base/flow_base_client.py",
+      "sha256": "f5d565ce68e044c980ea60df0bb47ab87679f8f9d5fe6dc5545b79a2c1a4ea42",
+      "transformed": false
+    },
+    "i2rt/i2rt/flow_base/tests/test_caster_steering_shutdown.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/flow_base/tests/test_caster_steering_shutdown.py",
+      "sha256": "ab41992701031497e6dff29d5018fe2a6b159c32bab72a0be6f3965d627774be",
+      "transformed": false
+    },
+    "i2rt/i2rt/flow_base/tests/test_odometry_integration.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/flow_base/tests/test_odometry_integration.py",
+      "sha256": "42fcf4574ab1b4eb5ced62b69b0e6ccd098657882e9d6ab79882b3672a960f9f",
+      "transformed": false
+    },
+    "i2rt/i2rt/flow_base/tests/test_caster_steering_check.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/flow_base/tests/test_caster_steering_check.py",
+      "sha256": "1999b708640d4d9487006bebb17cff9adb234c977464f23dec1be1e89ef8d7eb",
+      "transformed": false
+    },
+    "i2rt/i2rt/utils/encoder_manager.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/utils/encoder_manager.py",
+      "sha256": "04b5bcba6615521e35a2de9eb522f4d623f11a0a4b3b1e2684a858f2032d3d21",
+      "transformed": false
+    },
+    "i2rt/i2rt/utils/mujoco_utils.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/utils/mujoco_utils.py",
+      "sha256": "07373127c94c694ccbf872ef071fb7e4170541a6b00b6375305884ceb707383a",
+      "transformed": false
+    },
+    "i2rt/i2rt/utils/viser_control_interface.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/utils/viser_control_interface.py",
+      "sha256": "c1e63fdcb9b0a9214daeeedf26d7f1047e0f561d7e60f52f85f78ebc2879126b",
+      "transformed": false
+    },
+    "i2rt/i2rt/utils/gamepad_utils.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/utils/gamepad_utils.py",
+      "sha256": "5fcd79feb46f3d9844835676df7dc970e8c9425b8275f5705c8b56c358c9cd6e",
+      "transformed": false
+    },
+    "i2rt/i2rt/utils/mujoco_control_interface.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/utils/mujoco_control_interface.py",
+      "sha256": "d1cce8f18bc86757b26110bdacfaec5615f24d9657ad33ba7b4b202d9dc15971",
+      "transformed": false
+    },
+    "i2rt/i2rt/utils/recording.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/utils/recording.py",
+      "sha256": "ecf75c3b291f18431fb8b90362cd9b6a4368ae8c4a4ba48079124bcdba473594",
+      "transformed": false
+    },
+    "i2rt/i2rt/utils/utils.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/utils/utils.py",
+      "sha256": "fe634ceee3b30e57742a52fc8156222355abd21fcf6ab3dd6f4f298bb0464ffe",
+      "transformed": false
+    },
+    "i2rt/i2rt/utils/usb_gpio_driver.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/utils/usb_gpio_driver.py",
+      "sha256": "049c7851facff5b9c2abe01d4f40705c8dd1be5e9cd0a8602a7596143286b300",
+      "transformed": false
+    },
+    "i2rt/i2rt/utils/can_flash.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/utils/can_flash.py",
+      "sha256": "640c1b7554a1e8239dd4b509acc4f2b81bdbb3e634f84c0fc0cea98d911fb8a1",
+      "transformed": false
+    },
+    "i2rt/i2rt/utils/tests/conftest.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/utils/tests/conftest.py",
+      "sha256": "7c3a7edd31f096d6a9c9c7ad36f89ec547d2a6b18541bccb4858d53dee546b0f",
+      "transformed": false
+    },
+    "i2rt/i2rt/utils/tests/test_usb_gpio_driver.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/utils/tests/test_usb_gpio_driver.py",
+      "sha256": "86f9d3a289c82ebd6f7359b7d49beab60cf66ccfea50252506c22b64197dbe8c",
+      "transformed": false
+    },
+    "i2rt/i2rt/utils/tests/test_recording.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/utils/tests/test_recording.py",
+      "sha256": "47a8831a6ed40fcfedadc2d7115f47e7a3e9988010e4570c2f0e1abc777fc469",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/__init__.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/__init__.py",
+      "sha256": "411df514791565fdff0cc5e537f20178e7157aa4cb815a26dfa97de5e9f9275a",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/scripts/simplify_mesh.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/scripts/simplify_mesh.py",
+      "sha256": "db33e47c0cfd445fb75b6859a3f071a71b5ee187a4a93150736baf46ad24607f",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/linear_4310/linear_4310.xml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/linear_4310/linear_4310.xml",
+      "sha256": "b30cf347d35b72dfc0e1c32d57f1c868e4d79a02d916d6dc5b48222a80544c64",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_left.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_left.stl",
+      "sha256": "03d94f53d7b5e9e1871ea6f3925c68d7a2f894b08e0c575fa0b9ed4024684ff7",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/linear_4310/assets/gripper.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/linear_4310/assets/gripper.stl",
+      "sha256": "d949c401186197d842ca8f9b23bfcbf24bed8461b421df06093c65e4ead21f5d",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_right.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_right.stl",
+      "sha256": "8f620aae9c15e00e2ea4e5bf5e9a49e7edb2d23128b8955cfacc0da8da45c72f",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/no_gripper/no_gripper.xml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/no_gripper/no_gripper.xml",
+      "sha256": "3966ac049b88a77586bb99989c29e5113309b4565652a0b641c6199e27aecb51",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/flexible_4310/flexible_4310.urdf": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/flexible_4310/flexible_4310.urdf",
+      "sha256": "027d6bb62a345524920075875a5b6abcb1122d184451971fcd686c510e0991f4",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/flexible_4310/flexible_4310.xml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/flexible_4310/flexible_4310.xml",
+      "sha256": "db34d1b31f603b9ae973ee8d7e7d0e098e120931c929617ac9ea833fe48655a1",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/flexible_4310/assets/linear_module.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/flexible_4310/assets/linear_module.stl",
+      "sha256": "9f3b2c7d6620658f82834b48e638ba06d87a9f2e49dfaf4a388b06bd8001d0c9",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/flexible_4310/assets/soft_tips.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/flexible_4310/assets/soft_tips.stl",
+      "sha256": "fd5aa18526b8d3d7f9de7a2b9cea4c1de9d3fa8ea04aea245b7dc2c61621c67f",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/flexible_4310/assets/base.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/flexible_4310/assets/base.stl",
+      "sha256": "20a38fed135939f229b7b3cb0c1505b03d02c923f988e949fd9510668d9492b3",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/crank_4310/crank_4310.xml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/crank_4310/crank_4310.xml",
+      "sha256": "080e06cf7d7c06eb459061af8c39d0315214304d15b878d3ea2f95b2d2afaf36",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/crank_4310/assets/tip_left.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/crank_4310/assets/tip_left.stl",
+      "sha256": "b70f8c1e32ccfae03fec46ac10a0f04195347bc530ee761143a5d7c5bb07ae07",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/crank_4310/assets/gripper.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/crank_4310/assets/gripper.stl",
+      "sha256": "efbe5e92e44c715d9c0ea0617e412a24db6ea0f3dabf18edc6746cd685a5d85f",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/crank_4310/assets/tip_right.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/crank_4310/assets/tip_right.stl",
+      "sha256": "f074d03ca2a4fdc53cb7f47240111010b02b6fe7bae4465230b6ac3e5a1b32d6",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/linear_3507/linear_3507.xml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/linear_3507/linear_3507.xml",
+      "sha256": "002211dd14a4fb4a674bac08cd927890a129c77e0ee13e64b83dc067ead81352",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/linear_3507/assets/tip_left.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/linear_3507/assets/tip_left.stl",
+      "sha256": "03d94f53d7b5e9e1871ea6f3925c68d7a2f894b08e0c575fa0b9ed4024684ff7",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/linear_3507/assets/gripper.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/linear_3507/assets/gripper.stl",
+      "sha256": "d949c401186197d842ca8f9b23bfcbf24bed8461b421df06093c65e4ead21f5d",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/linear_3507/assets/tip_right.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/linear_3507/assets/tip_right.stl",
+      "sha256": "8f620aae9c15e00e2ea4e5bf5e9a49e7edb2d23128b8955cfacc0da8da45c72f",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/gripper/yam_teaching_handle/yam_teaching_handle.xml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/gripper/yam_teaching_handle/yam_teaching_handle.xml",
+      "sha256": "dee94fae82ce63ce1e54d8b5b2e3900fa72f5f2c10e95328e8adaea8066f96d2",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v1/yam_ultra.xml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v1/yam_ultra.xml",
+      "sha256": "ee8c33a2b941c8fc2859baffbc297c1975b899e39ccd35862dcf38de6cbc7c81",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v1/README.md": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v1/README.md",
+      "sha256": "7a125e2f4c6384af59595c0d64dd35ceaa46ae9ac64dbe4799e6c9f41e19a4e2",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v1/yam_ultra.urdf": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v1/yam_ultra.urdf",
+      "sha256": "7938f5bb4aafe67eea0436e8d0581ee56fc4ef069b75003616e54bce3d033e8a",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/link5.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/link5.stl",
+      "sha256": "2f8e28b73d62398d63915d83bc3c06c9da480635030705c654ac669ff8528169",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/tip_left.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/tip_left.stl",
+      "sha256": "c5f456f1c4e866ec137c40f943bc0a5b41665fcb5caa063f88268d4eccd3d584",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/link4.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/link4.stl",
+      "sha256": "73442dc089bd0c2eb2888ab37b90f04d7d9d5b02fdc1388ab30ec1daa38b2b6d",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/gripper.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/gripper.stl",
+      "sha256": "3becdb776013e76d2550526ad6dbf5e079a5138f25f5c3faa2decd46d6feb45e",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/link1.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/link1.stl",
+      "sha256": "b0efdd643f9d471fba84cea9c2f289aeca8b3872583f149968f2b967bec7d753",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/link3.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/link3.stl",
+      "sha256": "13d10c077fe494500ca127080ac63be1e9ca46517517bb037e55557f37934a5d",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/link2.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/link2.stl",
+      "sha256": "1db8d363b091b69eb74de755e30e3019d6227a5540e6099d4d0ae625fd107d14",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/base.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/base.stl",
+      "sha256": "e42fb29e0faea797023c4dd2dfdcd758bee800c50ead4575f80d29667f3c1405",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/tip_right.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v1/assets/tip_right.stl",
+      "sha256": "7070caa7a22ed3f83c36c9b044432def99d36ddae21ee392d1f62f8469de269f",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v2/yam_ultra.xml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v2/yam_ultra.xml",
+      "sha256": "1b3859937ed9c3bf8e3bcf92950d4255a98a8f80235e7bdee7f53157205626c0",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v2/README.md": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v2/README.md",
+      "sha256": "f41c62659b402682c88dc04ccf8c42541f36abb48b964c012bc6602ba1fb4451",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v2/yam_ultra.urdf": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v2/yam_ultra.urdf",
+      "sha256": "7c30b3fd68d677f294582f85b75fcc1ec23170b03cc632a5f6e0c5e9b667b871",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/link5.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/link5.stl",
+      "sha256": "94b9e8265a673e6ba7432757882cda352b3e2f6f596f2e97cf55490ff32d0ba9",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/tip_left.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/tip_left.stl",
+      "sha256": "e480ccd12ccd7970bb8b4d15ae29a080fa087badd2af8dbee505ae63bf36d67e",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/link4.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/link4.stl",
+      "sha256": "fb70d5b1c5d66e0a48027ad6fe15e801424417647a5c7a7d7b6e9ae1f67285f0",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/gripper.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/gripper.stl",
+      "sha256": "ef3f3285470f1f242a10e75f67fe0e893a991e16a4f44d7476460f09561482cd",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/link1.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/link1.stl",
+      "sha256": "9d9cf7aafa8ef41f1f126c96ecfdf791ca131126562067d7f422b08f3c3fe37b",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/link3.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/link3.stl",
+      "sha256": "42a320344d8f3b5d4c784a7a98bee5ec9109da4226c31acf3d51652c8ea74b66",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/link2.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/link2.stl",
+      "sha256": "0060599210afba9632bdbe824389301f6aadf7520fd692edcb167a5e5833ed8b",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/base.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/base.stl",
+      "sha256": "663a03e2324929a6d737287aa4c05f292d8f8a7a9bd0cf60d2f62f45dc3f1dfd",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/tip_right.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_ultra/v2/assets/tip_right.stl",
+      "sha256": "900513b50def141c7e7a2c64fb564d604a460c83779c3d52993263ac56f79670",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/big_yam/v1/README.md": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/big_yam/v1/README.md",
+      "sha256": "4199faac9b1107a1d761830c12b41e18521be493fdbc4800563e5e0f641a946b",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/big_yam/v1/big_yam.urdf": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/big_yam/v1/big_yam.urdf",
+      "sha256": "b49f6afbf92c7e493f262a12219b4d31fc87278a4627f7b83cbd74ececaf11a8",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/big_yam/v1/big_yam.xml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/big_yam/v1/big_yam.xml",
+      "sha256": "b97cff530c2f4297bac3041326a51f53223a60e29fa65588fe3bc65aa1a8623e",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/big_yam/v1/assets/link5.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/big_yam/v1/assets/link5.stl",
+      "sha256": "339a8f4c76f05f09dae5370ac30b6913d8116660082e297364cdcf8b94f3fa42",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/big_yam/v1/assets/tip_left.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/big_yam/v1/assets/tip_left.stl",
+      "sha256": "4ac0e4ba5fe5f37cf0b44275dfaea2b1ded18c4ec338f2bde6227ac0db289bad",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/big_yam/v1/assets/link4.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/big_yam/v1/assets/link4.stl",
+      "sha256": "5764d2f723c033f2d6b13e0ac59828c32c0de0d68b61dd5f10bd29022de6f5a7",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/big_yam/v1/assets/gripper.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/big_yam/v1/assets/gripper.stl",
+      "sha256": "701ac4a0383aad737dfbb62bddb31f9934d9c462a81ff6d6263eee13c091bc33",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/big_yam/v1/assets/link1.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/big_yam/v1/assets/link1.stl",
+      "sha256": "18c405acd943c73321a4bd3adb04ecd5e4f80629fb6db06809e8bc433553aaa9",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/big_yam/v1/assets/link3.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/big_yam/v1/assets/link3.stl",
+      "sha256": "df00e9b03a39d6662b0c5493f26b2262f8a689887bf9662e0ce0ab26238a3207",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/big_yam/v1/assets/link2.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/big_yam/v1/assets/link2.stl",
+      "sha256": "87ed15ccc182b1d994eade6bbc2f8d9d83c48fc4d6d5111c4627be60f736befa",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/big_yam/v1/assets/base.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/big_yam/v1/assets/base.stl",
+      "sha256": "7d86f260d65cd37b294291412365fe5e403b595ceaa234e78286b95dc7aff77a",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/big_yam/v1/assets/tip_right.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/big_yam/v1/assets/tip_right.stl",
+      "sha256": "add6dac5003603043c3c4b78605a4e691bc450ed7040871ee4aa4db84d511da3",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_pro/v1/yam_pro.urdf": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_pro/v1/yam_pro.urdf",
+      "sha256": "fbdb9928a2bb149890c9e3198d715c2daa8fc069868ae6668d7df1a71f7c74bf",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_pro/v1/README.md": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_pro/v1/README.md",
+      "sha256": "bcc530334f27ca6d888b53ac08568a4aea24dcbecc17e69bc67c8a9e496dc04a",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_pro/v1/yam_pro.xml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_pro/v1/yam_pro.xml",
+      "sha256": "dcf9b904fe184420709699b9ef9bc2d141b49365d4f323545714ead5b4c05de2",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/link5.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/link5.stl",
+      "sha256": "f70eb1191d6a1ccbb748a46fe8ba541f38094c9829fd1859300e70360c5a07c7",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/tip_left.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/tip_left.stl",
+      "sha256": "281354d77e4914ccd994b6c71fecce49a91527701f268d318f801769a6913685",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/link4.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/link4.stl",
+      "sha256": "42740ce2bb8693760a35dc6e9e8fe0981999c02d6bf167a465c9936acf41c557",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/gripper.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/gripper.stl",
+      "sha256": "e0dad958755f0a9d58e6bea4f16fed2849146ae81c0dbd45487aff308cb49e58",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/link1.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/link1.stl",
+      "sha256": "41f7dfbd0471a0f96884c73782e82927f2bbc6aced9b55c0111da1b52d6e0c50",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/link3.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/link3.stl",
+      "sha256": "9650a114393881b54a68822ba3fb48fcd3318023ebecaf251e4f7804e91f801c",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/link2.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/link2.stl",
+      "sha256": "067b51567a95a631d50fc02515bd045a2eb7f2f34489d5aec31d9f3f6ce58b30",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/base.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/base.stl",
+      "sha256": "d95a5aa0c06a5ef6da02788b0df5a14e4202c1ae8eb2771a7f6f8947e3a490c7",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/tip_right.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam_pro/v1/assets/tip_right.stl",
+      "sha256": "070925233d4b742c05c4d5508e951deba5947c2fabfa336a4e33db599c70ac3a",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/yam.xml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/yam.xml",
+      "sha256": "36203fe5c845afbd201d3cea4c94f6e4b8e1a2929038c1e4aa22ad30e076322e",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/yam.urdf": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/yam.urdf",
+      "sha256": "c0967cf85c4904a142c3aa2bb7453af609354ee94997900040fd0b3e1b756bb8",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/README.md": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/README.md",
+      "sha256": "401ef6b846ae4bd968b95a73bf9f16f3b82a9b6142419bcf97779f48c2936ea9",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/assets/link5.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/assets/link5.stl",
+      "sha256": "f70eb1191d6a1ccbb748a46fe8ba541f38094c9829fd1859300e70360c5a07c7",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/assets/tip_left.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/assets/tip_left.stl",
+      "sha256": "281354d77e4914ccd994b6c71fecce49a91527701f268d318f801769a6913685",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/assets/link4.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/assets/link4.stl",
+      "sha256": "42740ce2bb8693760a35dc6e9e8fe0981999c02d6bf167a465c9936acf41c557",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/assets/gripper.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/assets/gripper.stl",
+      "sha256": "e0dad958755f0a9d58e6bea4f16fed2849146ae81c0dbd45487aff308cb49e58",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/assets/link1.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/assets/link1.stl",
+      "sha256": "41f7dfbd0471a0f96884c73782e82927f2bbc6aced9b55c0111da1b52d6e0c50",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/assets/link3.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/assets/link3.stl",
+      "sha256": "9650a114393881b54a68822ba3fb48fcd3318023ebecaf251e4f7804e91f801c",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/assets/link2.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/assets/link2.stl",
+      "sha256": "067b51567a95a631d50fc02515bd045a2eb7f2f34489d5aec31d9f3f6ce58b30",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/assets/base.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/assets/base.stl",
+      "sha256": "d95a5aa0c06a5ef6da02788b0df5a14e4202c1ae8eb2771a7f6f8947e3a490c7",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/assets/tip_right.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/assets/tip_right.stl",
+      "sha256": "070925233d4b742c05c4d5508e951deba5947c2fabfa336a4e33db599c70ac3a",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/tip_left.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/tip_left.stl",
+      "sha256": "b70f8c1e32ccfae03fec46ac10a0f04195347bc530ee761143a5d7c5bb07ae07",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/gripper.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/gripper.stl",
+      "sha256": "efbe5e92e44c715d9c0ea0617e412a24db6ea0f3dabf18edc6746cd685a5d85f",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/tip_right.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/tip_right.stl",
+      "sha256": "f074d03ca2a4fdc53cb7f47240111010b02b6fe7bae4465230b6ac3e5a1b32d6",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/station/yam_station_crank_4310_d405/yam_station_crank_4310_d405.xml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/station/yam_station_crank_4310_d405/yam_station_crank_4310_d405.xml",
+      "sha256": "1f6faa19d0a36d7a6ff28ff018ea95c42bde5457bd58d749602bcdf067798501",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/station/yam_station_crank_4310_d405/yam_station_crank_4310_d405.urdf": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/station/yam_station_crank_4310_d405/yam_station_crank_4310_d405.urdf",
+      "sha256": "db10cf79a36363f8267c7fa416b6f8b1e05c187d7ead5ea1e40e8d5d76998b38",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/station/yam_station_crank_4310_d405/README.md": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/station/yam_station_crank_4310_d405/README.md",
+      "sha256": "6ae5a477aef26f8d352ff6ecfe7aa502d972472ae8d78d822512066d6d698564",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/station/assets/decxin_top.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/station/assets/decxin_top.stl",
+      "sha256": "30267683328b69051d11a2aca2fb60006716329c6b5ee4cefe6e21f1545f9b31",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/station/assets/d405_wrist_crank_4310.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/station/assets/d405_wrist_crank_4310.stl",
+      "sha256": "8aded328eac0dfccae6a9d43fff8daec8f0ad8291ab2dc67229b0f9142838843",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/station/assets/d405_wrist_linear_4310.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/station/assets/d405_wrist_linear_4310.stl",
+      "sha256": "f01bcd92b447c3a44c1ad9345367628d4157fe4c07b545ccbf9bc4ae81115112",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/station/assets/d405_top.stl": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/station/assets/d405_top.stl",
+      "sha256": "480453e27beb82122615d2f898623573bf50f202f54305c2407e69770c2ea173",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/yam_station_linear_4310_d405.urdf": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/yam_station_linear_4310_d405.urdf",
+      "sha256": "5f7b5beee13c2df1986ac6e434c63e9fb9e381d33740d764556298a2a18919be",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/yam_station_linear_4310_d405.xml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/yam_station_linear_4310_d405.xml",
+      "sha256": "9d398a8bcc65269b63d0f589b8dc939c81a9228b692f0b4f3cb90801e4731a45",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/README.md": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/README.md",
+      "sha256": "c2cb31a9592f6fc4e4fa92214cb0b1d9708116de73cc1380c6af11595a62e528",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/station/yambox_linear_4310_d405_decxin/README.md": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/station/yambox_linear_4310_d405_decxin/README.md",
+      "sha256": "b9475421408be45d04d65152fe766e438da850d91bbec4618e3b5b1866faa48b",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/station/yambox_linear_4310_d405_decxin/yambox_linear_4310_d405_decxin.xml": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/station/yambox_linear_4310_d405_decxin/yambox_linear_4310_d405_decxin.xml",
+      "sha256": "3efb911b05206361b83dca0c332c57f54dd18e739e99d22ae43ddad3fffa6692",
+      "transformed": false
+    },
+    "i2rt/i2rt/robot_models/station/yambox_linear_4310_d405_decxin/yambox_linear_4310_d405_decxin.urdf": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/robot_models/station/yambox_linear_4310_d405_decxin/yambox_linear_4310_d405_decxin.urdf",
+      "sha256": "2608acf90aea12116cf46d26d1abd3da88b288879be5de483fe71279159b45cb",
+      "transformed": false
+    },
+    "i2rt/i2rt/motor_drivers/motor_check.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/motor_drivers/motor_check.py",
+      "sha256": "bcda0e930f647bc06159bc333e70497bdee1550dc09abe649cdec3739d8f9bbc",
+      "transformed": false
+    },
+    "i2rt/i2rt/motor_drivers/dm_driver.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/motor_drivers/dm_driver.py",
+      "sha256": "e30d0061998c12a86dbe954139f70858a011b0b71662942c1bc132db7a8a52ea",
+      "transformed": false
+    },
+    "i2rt/i2rt/motor_drivers/utils.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/motor_drivers/utils.py",
+      "sha256": "2cb3c3cdb813f7c74fb275005e5c7cbd1aff965547de340423c7b9645e1ff34b",
+      "transformed": false
+    },
+    "i2rt/i2rt/motor_drivers/can_interface.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/motor_drivers/can_interface.py",
+      "sha256": "2507f15fa704213c2d4a0382188832747bd992417981bcf424cc1714e408dad4",
+      "transformed": false
+    },
+    "i2rt/i2rt/motor_drivers/tests/test_motor_check_config.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/motor_drivers/tests/test_motor_check_config.py",
+      "sha256": "f124eb5de63b0cdf4b04fb8c05fd2d1dab2f74d226c7e40a7961da1b24c41626",
+      "transformed": false
+    },
+    "i2rt/i2rt/motor_drivers/tests/test_motor_check_types.py": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/candidate/i2rt/i2rt/motor_drivers/tests/test_motor_check_types.py",
+      "sha256": "12be60a61f1c02b34905b56bd5c7347424ed8cc2f58270fa515dccba64afe927",
+      "transformed": false
+    },
+    "deployment/yam196/client.production.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/prepared-config/client.production.yaml",
+      "sha256": "31ddffd4bb24b1b767195512b66ba45d2a6f2156111cb72eee47b7369ddd16ab",
+      "transformed": true,
+      "note": "Secrets replaced; site paths retained for dependency inventory, not portable defaults."
+    },
+    "deployment/yam196/policy.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/prepared-config/policy.yaml",
+      "sha256": "1c38dd9c484002896d9f5968adfcebfc06de53bc337a5c8fd59326772ec03f0c",
+      "transformed": true,
+      "note": "Secrets replaced; site paths retained for dependency inventory, not portable defaults."
+    },
+    "deployment/yam196/station.production.yaml.example": {
+      "source": "/home/ai/yam-r16-site-integration-20261127/prepared-config/station.production.yaml",
+      "sha256": "5d0479e208e032970f6f5b8d2f63f03c1b448ea7aa3d26c99339b477d7278497",
+      "transformed": true,
+      "note": "Secrets replaced; site paths retained for dependency inventory, not portable defaults."
+    },
+    "deployment/yam196/setup.yam2.json": {
+      "source": "/home/ai/yam2-roboeval-p2p3-20261116-e1420d78f8/prepared-setup/setup.yam2.json",
+      "sha256": "a20271e6bb60aa229f226b868e053d79b21e059955b99b359a02a7d82e34cf74",
+      "transformed": true,
+      "note": "Station calibration; never use on a different robot without remeasurement."
+    },
+    "deployment/yam196/systemd/yam2-web.service.example": {
+      "source": "/home/ai/.config/systemd/user/yam2-web.service",
+      "sha256": "f0483762bf8c2917779394ba172da2227cbb4fc4fbc0fdd6f775774069b588a9",
+      "transformed": true
+    },
+    "deployment/yam196/systemd/yam2-web.service.d/95-llm-proxy.conf.example": {
+      "source": "/home/ai/.config/systemd/user/yam2-web.service.d/95-llm-proxy.conf",
+      "sha256": "b055391760dfe725bc8eeb50a671058582014fe336fdca48ffd6e9a4731c41a6",
+      "transformed": true
+    },
+    "deployment/yam196/systemd/yam2-web.service.d/90-r16-site.conf.example": {
+      "source": "/home/ai/.config/systemd/user/yam2-web.service.d/90-r16-site.conf",
+      "sha256": "9b861a90eb191c8c5db543627e92104f6d070baf06e31d04daef92161da7e219",
+      "transformed": true
+    },
+    "deployment/yam196/systemd/yam2-gui.service.example": {
+      "source": "/home/ai/.config/systemd/user/yam2-gui.service",
+      "sha256": "3aea66d77582d8c2b889212dc204d2df6a229ccbe694656be4db9fe41f3dfc1a",
+      "transformed": true
+    },
+    "deployment/yam196/systemd/yam2-gui.service.d/95-llm-proxy.conf.example": {
+      "source": "/home/ai/.config/systemd/user/yam2-gui.service.d/95-llm-proxy.conf",
+      "sha256": "b055391760dfe725bc8eeb50a671058582014fe336fdca48ffd6e9a4731c41a6",
+      "transformed": true
+    },
+    "deployment/yam196/systemd/yam2-gui.service.d/30-dreamlabs.conf.example": {
+      "source": "/home/ai/.config/systemd/user/yam2-gui.service.d/30-dreamlabs.conf",
+      "sha256": "026ea91e32d7e63d75ccf215249ba38489a4750d19b08ace0165a8ccb45c173e",
+      "transformed": true
+    },
+    "deployment/yam196/systemd/yam2-gui.service.d/90-r16-site.conf.example": {
+      "source": "/home/ai/.config/systemd/user/yam2-gui.service.d/90-r16-site.conf",
+      "sha256": "a1433158d816ab3c002c7490b5958985026bea5d9f91f4a68786178b9ffe7e2b",
+      "transformed": true
+    },
+    "deployment/yam196/systemd/yam2-policy.service.example": {
+      "source": "/home/ai/.config/systemd/user/yam2-policy.service",
+      "sha256": "bf86d1e00233b221f735eab34c0068da72a9e5990cd585fcc5515c65a6d126f8",
+      "transformed": true
+    },
+    "deployment/yam196/systemd/colosseum-auto-upload.service.example": {
+      "source": "/home/ai/.config/systemd/user/colosseum-auto-upload.service",
+      "sha256": "3310f2a0b4abf50210f144895f58657c4c2287357084eae8b9f2bc773e6b015a",
+      "transformed": true
+    },
+    "deployment/yam196/systemd/colosseum-auto-upload.service.d/90-r16-site.conf.example": {
+      "source": "/home/ai/.config/systemd/user/colosseum-auto-upload.service.d/90-r16-site.conf",
+      "sha256": "89d3b17f5c373e8b8b349eb0a6baf7f59c218ee9af9d03891899ba2de8903fc2",
+      "transformed": true
+    },
+    "deployment/yam196/systemd/colosseum-auto-upload.timer.example": {
+      "source": "/home/ai/.config/systemd/user/colosseum-auto-upload.timer",
+      "sha256": "a0c0370b1dd56adc294491220256c878ad9269a5dd9e77a8a3ab161c8214729b",
+      "transformed": true
+    }
+  }
+}

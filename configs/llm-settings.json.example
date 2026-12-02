@@ -1,0 +1,6 @@
+{
+  "llm_api_keys": {
+    "openai": "REPLACE_LOCALLY",
+    "anthropic": "REPLACE_LOCALLY"
+  }
+}

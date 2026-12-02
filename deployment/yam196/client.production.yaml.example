@@ -1,0 +1,82 @@
+url: wss://191.222.219.43
+api_url: https://191.222.219.43
+token: REPLACE_LOCALLY
+institution: FrodoBots
+robot_type: yam
+track: 1
+policy_server_url: ws://127.0.0.1:8000
+use_local_action_contract: false
+llm_api_keys:
+  openai: env:OPENAI_API_KEY
+  xai: env:XAI_API_KEY
+  anthropic: env:ANTHROPIC_API_KEY
+control_hz: 30
+cameras:
+  head_image: '263122074809'
+  left_image: '260322278322'
+  right_image: '260422273031'
+adapter_config:
+  left_channel: can_left
+  right_channel: can_right
+  left_gripper_limits:
+  - 6.4242389562829025
+  - 1.2201495384145868
+  right_gripper_limits:
+  - 6.435301747158007
+  - 1.2178606851300824
+  left_gripper_calibration_offset: 0.0
+  right_gripper_calibration_offset: 0.0
+  joint_low:
+  - -2.61799
+  - 0.0
+  - 0.0
+  - -1.69297
+  - -1.5708
+  - -2.0944
+  - -2.61799
+  - 0.0
+  - 0.0
+  - -1.69297
+  - -1.5708
+  - -2.0944
+  joint_high:
+  - 2.967057074800567
+  - 3.490657074800567
+  - 2.967057074800567
+  - 1.396267074800567
+  - 1.396267074800567
+  - 1.9198670748005668
+  - 2.967057074800567
+  - 3.490657074800567
+  - 2.967057074800567
+  - 1.396267074800567
+  - 1.396267074800567
+  - 1.9198670748005668
+  joint_max_step:
+  - 0.05
+  - 0.05
+  - 0.05
+  - 0.05
+  - 0.05
+  - 0.05
+  - 0.05
+  - 0.05
+  - 0.05
+  - 0.05
+  - 0.05
+  - 0.05
+  joint_step_mode: clip_commanded
+  joint_limit_mode: clip
+  joint_limit_margin: 0
+  gripper_max_step: 0.15
+  zero_position_tolerance: 0.05
+  camera_timeout_ms: 1000
+recording: true
+skip_upload: true
+max_trial_steps: 800
+test: false
+evaluation_dir: /home/ai/colosseum-client/local/eval_runs
+scene: Haichuan 40 chair
+deadline_ms: 60000
+roboeval_setup: /home/ai/yam2-roboeval-p2p3-20261116-e1420d78f8/prepared-setup/setup.yam2.json
+roboeval_state_hz: 100

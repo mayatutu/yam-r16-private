@@ -1,0 +1,6 @@
+[Service]
+Environment="PYTHONPATH=/home/ai/yam-r16-site-integration-20261127/candidate/client/src:/home/ai/yam-r16-site-integration-20261127/candidate/policy/src:/home/ai/yam-r16-site-integration-20261127/candidate/i2rt"
+Environment=PYTHONDONTWRITEBYTECODE=1
+WorkingDirectory=/home/ai/yam-r16-site-integration-20261127/candidate/ui
+ExecStart=
+ExecStart=/home/ai/colosseum-client/.venv/bin/python -B -u /home/ai/yam-r16-site-integration-20261127/candidate/ui/app.py --station /home/ai/yam-r16-site-integration-20261127/prepared-config/station.production.yaml --host 0.0.0.0 --port 8772

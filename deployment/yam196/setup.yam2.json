@@ -1,0 +1,141 @@
+{
+  "calibrated": true,
+  "calibration_version": "yam2-inherited-geometry-20261113",
+  "robot_model": "I2RT YAM / LINEAR_4310",
+  "model_path": "models/model.xml",
+  "urdf_path": "models/robot.urdf",
+  "arms": {
+    "left": {
+      "eef_site": "grasp_site",
+      "camera_serial": "260322278322",
+      "joint_names": [
+        "joint1",
+        "joint2",
+        "joint3",
+        "joint4",
+        "joint5",
+        "joint6"
+      ],
+      "gripper": {
+        "readings": [
+          0,
+          1
+        ],
+        "widths_m": [
+          0.0,
+          0.092
+        ],
+        "min_width_m": 0.0,
+        "max_width_m": 0.092,
+        "measurement_source": "user confirmed 2026-11-04",
+        "direction": "larger means more open"
+      },
+      "base_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.26
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "right": {
+      "eef_site": "grasp_site",
+      "camera_serial": "260422273031",
+      "joint_names": [
+        "joint1",
+        "joint2",
+        "joint3",
+        "joint4",
+        "joint5",
+        "joint6"
+      ],
+      "gripper": {
+        "readings": [
+          0,
+          1
+        ],
+        "widths_m": [
+          0.0,
+          0.092
+        ],
+        "min_width_m": 0.0,
+        "max_width_m": 0.092,
+        "measurement_source": "user confirmed 2026-11-04",
+        "direction": "larger means more open"
+      },
+      "base_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.26
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "fixed_cameras": {
+    "head_image": {
+      "serial": "263122074809"
+    }
+  },
+  "world_axes": {
+    "x": "forward toward workspace",
+    "y": "left when viewing toward workspace",
+    "z": "up"
+  },
+  "calibration_scope": "arm base geometry and gripper widths; cameras use factory intrinsics/extrinsics only",
+  "geometry_provenance": {
+    "translation": "user-confirmed base centres and common height",
+    "rotation": "official equal-orientation mounts and +X forward model convention; attended direction check pending",
+    "software_assembly_complete": true,
+    "physical_validation_complete": false,
+    "current_rig_revalidation_complete": false,
+    "current_model_assembled": true
+  },
+  "acceptance": {
+    "camera_min_fps": 15,
+    "state_sampling": "configured control rate; report measured rate and gaps",
+    "pending": [
+      "attended arm direction/left-right and real output verification",
+      "operating torque/speed limit source verification"
+    ]
+  },
+  "current_model_resources_required": false
+}

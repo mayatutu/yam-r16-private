@@ -1,0 +1,6 @@
+[Service]
+Environment="PYTHONPATH=/home/ai/yam-r16-site-integration-20261127/candidate/client/src:/home/ai/yam-r16-site-integration-20261127/candidate/policy/src:/home/ai/yam-r16-site-integration-20261127/candidate/i2rt"
+Environment=PYTHONDONTWRITEBYTECODE=1
+WorkingDirectory=/home/ai/yam-r16-site-integration-20261127/candidate/client
+ExecStart=
+ExecStart=/home/ai/colosseum-client/.venv/bin/python -B -u /home/ai/yam-r16-site-integration-20261127/candidate/client/scripts/eval_gui.py --config /home/ai/yam-r16-site-integration-20261127/prepared-config/client.production.yaml --server-dir /home/ai/colosseum-policy-server --server-config /home/ai/yam-r16-site-integration-20261127/prepared-config/policy.yaml --llm-keys /home/ai/colosseum-client/local/llm-keys.env --claude-env /home/ai/colosseum-client/local/claude-account.env --port 8770

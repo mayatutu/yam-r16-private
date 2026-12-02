@@ -1,0 +1,5 @@
+[Service]
+Environment="PYTHONPATH=/home/ai/yam-r16-site-integration-20261127/candidate/client/src:/home/ai/yam-r16-site-integration-20261127/candidate/policy/src:/home/ai/yam-r16-site-integration-20261127/candidate/i2rt"
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=
+ExecStart=/home/ai/colosseum-client/.venv/bin/python /home/ai/yam-r16-site-integration-20261127/candidate/client/scripts/auto_upload.py

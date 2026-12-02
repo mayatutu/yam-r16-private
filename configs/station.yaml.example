@@ -1,0 +1,12 @@
+robot: yam
+client_root: /absolute/release/client
+client_python: /absolute/client-venv/bin/python
+robot_config: /absolute/private/robot.yaml
+policy_config: /absolute/private/policy.yaml
+database: /absolute/private/data/yam.sqlite3
+preserve_failed_captures: true
+task_difficulty_enabled: true
+feishu_reporting_enabled: false
+provider_urls:
+  openai: https://api.openai.com/v1
+  anthropic: https://api.anthropic.com/v1

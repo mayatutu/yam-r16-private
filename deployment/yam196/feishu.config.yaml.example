@@ -1,0 +1,22 @@
+devices:
+- Y1
+- Y2
+evaluators:
+- T0
+- T1
+- T2
+- T3
+- T4
+- T5
+- T6
+- T7
+- T8
+- T9
+feishu:
+  enabled: true
+  form_url: REPLACE_LOCALLY
+  field_score_a: fldtycuINc
+  field_score_b: fldoVZsMT0
+  field_tester: fldwRWD7Zp
+  field_prefer: fldVzvFbaY
+  field_device: fldyCSrBi7
